@@ -7,6 +7,7 @@ Fully aligned with Tableau 2026.2 internal DTD & VisualDoc requirements:
 - Complete <datasource-dependencies> + <column-instance> on every worksheet
 - Complete <viewpoints> + <window class='worksheet'> entries for every sheet (fixes 2805CF18)
 """
+import re
 import uuid
 import zipfile
 import xml.etree.ElementTree as ET
@@ -74,10 +75,16 @@ def resolve_field(ds_name, raw_ref, ds_dfs):
     bare = col_bracket.strip("[]")
     if bare in CALC_META:
         dt, role, mt, fml = CALC_META[bare]
-        suffix = "qk" if mt == "quantitative" else "nk"
-        inst_name = f"[usr:{bare}:{suffix}]"
+        is_row_dim = (role == "dimension")
+        if is_row_dim:
+            inst_name = f"[none:{bare}:nk]"
+            deriv = "None"
+        else:
+            suffix = "qk" if mt == "quantitative" else "nk"
+            inst_name = f"[usr:{bare}:{suffix}]"
+            deriv = "User"
         cdef = f"            <column datatype='{dt}' name='[{q(bare)}]' role='{role}' type='{mt}'><calculation class='tableau' formula='{q(fml)}' /></column>"
-        cinst = f"            <column-instance column='[{q(bare)}]' derivation='User' name='{q(inst_name)}' pivot='key' type='{mt}' />"
+        cinst = f"            <column-instance column='[{q(bare)}]' derivation='{deriv}' name='{q(inst_name)}' pivot='key' type='{mt}' />"
         return f"[{ds_name}].{inst_name}", cdef, cinst
 
     df = ds_dfs[ds_name]
@@ -100,16 +107,65 @@ def resolve_field(ds_name, raw_ref, ds_dfs):
     return f"[{ds_name}].{inst_name}", cdef, cinst
 
 
+def collect_calc_deps(bare, found=None):
+    if found is None: found = {}
+    if bare not in CALC_META or bare in found: return found
+    dt, role, mt, fml = CALC_META[bare]
+    found[bare] = (dt, role, mt, fml)
+    for ref in re.findall(r"\[([^\]]+)\]", fml):
+        if ref in CALC_META:
+            collect_calc_deps(ref, found)
+    return found
+
+
+def params_dep_block(formulas):
+    needed = set()
+    for fml in formulas:
+        for m in re.findall(r"\[Parameters\]\.\[([^\]]+)\]", fml):
+            needed.add(m)
+    if not needed:
+        return "", ""
+    p_defs = {
+        "P_KPI_Select": ("string", "nominal", '"Churn Rate"'),
+        "P_Risk_Threshold": ("real", "quantitative", "0.58"),
+        "P_Campaign_Budget": ("real", "quantitative", "150000"),
+        "P_Discount_Pct": ("real", "quantitative", "0.15"),
+        "P_Targeting_Pct": ("real", "quantitative", "0.80"),
+        "P_Success_Rate": ("real", "quantitative", "0.30"),
+        "P_CAC": ("real", "quantitative", "350"),
+        "P_Contact_Cost": ("real", "quantitative", "25"),
+        "P_Gross_Margin": ("real", "quantitative", "0.70"),
+    }
+    cols = []
+    for pn in sorted(needed):
+        if pn in p_defs:
+            dt, mt, val = p_defs[pn]
+            cols.append(f"            <column datatype='{dt}' name='[{pn}]' param-domain-type='range' role='measure' type='{mt}' value='{q(val)}'><calculation class='tableau' formula='{q(val)}' /></column>")
+    if not cols:
+        return "", ""
+    return (
+        "\n            <datasource name='Parameters' />",
+        "\n          <datasource-dependencies datasource='Parameters'>\n" + "\n".join(cols) + "\n          </datasource-dependencies>",
+    )
+
+
 def make_kpi_ws(name, title, ds, mref, num_fmt, accent, sub):
     bare = mref.strip("[]")
+    chain = collect_calc_deps(bare)
+    cdefs = "\n".join(
+        f"            <column datatype='{dt}' name='[{q(cn)}]' role='{role}' type='{mt}'><calculation class='tableau' formula='{q(fml)}' /></column>"
+        for cn, (dt, role, mt, fml) in chain.items()
+    )
+    p_ds, p_dep = params_dep_block([fml for _, _, _, fml in chain.values()])
     return f"""    <worksheet name='{q(name)}'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='{TEXT_SECONDARY}' fontsize='8'>{q(title.upper())}</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='{q(ds)}' name='{ds}' /></datasources>
+          <datasources><datasource caption='{q(ds)}' name='{ds}' />{p_ds}</datasources>
           <datasource-dependencies datasource='{ds}'>
+{cdefs}
             <column-instance column='{mref}' derivation='User' name='[usr:{bare}:qk]' pivot='key' type='quantitative' />
-          </datasource-dependencies>
+          </datasource-dependencies>{p_dep}
           <aggregation value='true' />
         </view>
         <style>
@@ -154,17 +210,34 @@ def make_chart_ws(name, title, ds, cols_s, rows_s, mark, color_hex, cfield, sfie
     if l_ref: enc.append(f"              <text column='{q(l_ref)}' />")
     mc = f"<format attr='mark-color' value='{color_hex}' />" if not c_ref else ""
 
+    # Include transitive calc deps & referenced Parameters + raw columns used inside calc formulas!
+    all_fmls = []
+    for raw_r in [cols_s, rows_s, cfield, sfield, lfield]:
+        if raw_r:
+            b = raw_r.strip().replace(f"[{ds}].", "").strip("[]")
+            if b in CALC_META:
+                ch = collect_calc_deps(b)
+                for cn, (dt, role, mt, fml) in ch.items():
+                    all_fmls.append(fml)
+                    deps[f"            <column datatype='{dt}' name='[{q(cn)}]' role='{role}' type='{mt}'><calculation class='tableau' formula='{q(fml)}' /></column>"] = True
+                    # Also ensure referenced raw columns in ds_dfs are declared!
+                    for rf in re.findall(r"\[([^\]]+)\]", fml):
+                        if rf in ds_dfs[ds].columns:
+                            rdt, rmt = col_dt(ds_dfs[ds][rf].dtype)
+                            rrole = "measure" if rmt == "quantitative" else "dimension"
+                            deps[f"            <column datatype='{rdt}' name='[{q(rf)}]' role='{rrole}' type='{rmt}' />"] = True
+    p_ds, p_dep = params_dep_block(all_fmls)
     dep_xml = ""
     if deps or insts:
         dep_xml = (f"\n          <datasource-dependencies datasource='{ds}'>\n"
                    + "\n".join(list(deps.keys()) + list(insts.keys()))
-                   + "\n          </datasource-dependencies>")
+                   + "\n          </datasource-dependencies>") + p_dep
 
     return f"""    <worksheet name='{q(name)}'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='{TEXT_PRIMARY}' fontsize='10'>{q(title)}</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='{q(ds)}' name='{ds}' /></datasources>{dep_xml}
+          <datasources><datasource caption='{q(ds)}' name='{ds}' />{p_ds}</datasources>{dep_xml}
           <aggregation value='true' />
         </view>
         <style>

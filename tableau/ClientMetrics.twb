@@ -512,6 +512,7 @@
         <view>
           <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
@@ -540,6 +541,7 @@
         <view>
           <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
             <column-instance column='[Calc_Churned_Customers]' derivation='User' name='[usr:Calc_Churned_Customers:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
@@ -568,6 +570,9 @@
         <view>
           <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
@@ -596,6 +601,10 @@
         <view>
           <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Retention_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='1 - [Calc_Churn_Rate]' /></column>
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Calc_Retention_Rate]' derivation='User' name='[usr:Calc_Retention_Rate:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
@@ -624,6 +633,7 @@
         <view>
           <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Active_MRR]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 0 THEN [Monthly Charge] ELSE 0 END)' /></column>
             <column-instance column='[Calc_Active_MRR]' derivation='User' name='[usr:Calc_Active_MRR:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
@@ -652,6 +662,7 @@
         <view>
           <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Annual_Rev_Loss]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 1 THEN [Monthly Charge] ELSE 0 END) * 12' /></column>
             <column-instance column='[Calc_Annual_Rev_Loss]' derivation='User' name='[usr:Calc_Annual_Rev_Loss:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
@@ -678,9 +689,14 @@
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>ACTIVE HIGH-RISK</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasources><datasource caption='ds_customers' name='ds_customers' />
+            <datasource name='Parameters' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='integer' name='[Calc_High_Risk_Count]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Customer ID] END)' /></column>
             <column-instance column='[Calc_High_Risk_Count]' derivation='User' name='[usr:Calc_High_Risk_Count:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='Parameters'>
+            <column datatype='real' name='[P_Risk_Threshold]' param-domain-type='range' role='measure' type='quantitative' value='0.58'><calculation class='tableau' formula='0.58' /></column>
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
@@ -708,6 +724,7 @@
         <view>
           <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Rev_at_Risk_Monthly]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 0 THEN [Churn_Probability] * [Monthly Charge] ELSE 0 END)' /></column>
             <column-instance column='[Calc_Rev_at_Risk_Monthly]' derivation='User' name='[usr:Calc_Rev_at_Risk_Monthly:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
@@ -734,9 +751,14 @@
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>AVG ESTIMATED CLV</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasources><datasource caption='ds_customers' name='ds_customers' />
+            <datasource name='Parameters' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_CLV_Avg]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG([Monthly Charge] * [Parameters].[P_Gross_Margin] * 24)' /></column>
             <column-instance column='[Calc_CLV_Avg]' derivation='User' name='[usr:Calc_CLV_Avg:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='Parameters'>
+            <column datatype='real' name='[P_Gross_Margin]' param-domain-type='range' role='measure' type='quantitative' value='0.70'><calculation class='tableau' formula='0.70' /></column>
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
@@ -762,9 +784,28 @@
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>NET RETENTION BENEFIT</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasources><datasource caption='ds_customers' name='ds_customers' />
+            <datasource name='Parameters' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Net_Benefit]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Expected_Ret_Benefit] - [Calc_Campaign_Cost]' /></column>
+            <column datatype='real' name='[Calc_Expected_Ret_Benefit]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Rev_Preserved] * [Parameters].[P_Gross_Margin]' /></column>
+            <column datatype='real' name='[Calc_Rev_Preserved]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Exp_Retained] * [Calc_Avg_Charge_HR] * 12' /></column>
+            <column datatype='real' name='[Calc_Exp_Retained]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Exp_Would_Churn] * [Parameters].[P_Success_Rate]' /></column>
+            <column datatype='real' name='[Calc_Exp_Would_Churn]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Targeted_Customers] * [Calc_Avg_Prob_HR]' /></column>
+            <column datatype='real' name='[Calc_Targeted_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='ROUND([Calc_High_Risk_Count] * [Parameters].[P_Targeting_Pct], 0)' /></column>
+            <column datatype='integer' name='[Calc_High_Risk_Count]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Customer ID] END)' /></column>
+            <column datatype='real' name='[Calc_Avg_Prob_HR]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Churn_Probability] END)' /></column>
+            <column datatype='real' name='[Calc_Avg_Charge_HR]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Monthly Charge] END)' /></column>
+            <column datatype='real' name='[Calc_Campaign_Cost]' role='measure' type='quantitative'><calculation class='tableau' formula='([Calc_Targeted_Customers] * [Parameters].[P_Contact_Cost]) + (([Calc_Exp_Retained] + 0.20 * MAX(0, [Calc_Targeted_Customers] - [Calc_Exp_Would_Churn])) * [Calc_Avg_Charge_HR] * 12 * [Parameters].[P_Discount_Pct])' /></column>
             <column-instance column='[Calc_Net_Benefit]' derivation='User' name='[usr:Calc_Net_Benefit:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='Parameters'>
+            <column datatype='real' name='[P_Contact_Cost]' param-domain-type='range' role='measure' type='quantitative' value='25'><calculation class='tableau' formula='25' /></column>
+            <column datatype='real' name='[P_Discount_Pct]' param-domain-type='range' role='measure' type='quantitative' value='0.15'><calculation class='tableau' formula='0.15' /></column>
+            <column datatype='real' name='[P_Gross_Margin]' param-domain-type='range' role='measure' type='quantitative' value='0.70'><calculation class='tableau' formula='0.70' /></column>
+            <column datatype='real' name='[P_Risk_Threshold]' param-domain-type='range' role='measure' type='quantitative' value='0.58'><calculation class='tableau' formula='0.58' /></column>
+            <column datatype='real' name='[P_Success_Rate]' param-domain-type='range' role='measure' type='quantitative' value='0.30'><calculation class='tableau' formula='0.30' /></column>
+            <column datatype='real' name='[P_Targeting_Pct]' param-domain-type='range' role='measure' type='quantitative' value='0.80'><calculation class='tableau' formula='0.80' /></column>
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
@@ -790,9 +831,29 @@
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>CAMPAIGN ROI %</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasources><datasource caption='ds_customers' name='ds_customers' />
+            <datasource name='Parameters' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Campaign_ROI]' role='measure' type='quantitative'><calculation class='tableau' formula='IF [Calc_Campaign_Cost] &gt; 0 THEN [Calc_Net_Benefit] / [Calc_Campaign_Cost] ELSE 0 END' /></column>
+            <column datatype='real' name='[Calc_Campaign_Cost]' role='measure' type='quantitative'><calculation class='tableau' formula='([Calc_Targeted_Customers] * [Parameters].[P_Contact_Cost]) + (([Calc_Exp_Retained] + 0.20 * MAX(0, [Calc_Targeted_Customers] - [Calc_Exp_Would_Churn])) * [Calc_Avg_Charge_HR] * 12 * [Parameters].[P_Discount_Pct])' /></column>
+            <column datatype='real' name='[Calc_Targeted_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='ROUND([Calc_High_Risk_Count] * [Parameters].[P_Targeting_Pct], 0)' /></column>
+            <column datatype='integer' name='[Calc_High_Risk_Count]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Customer ID] END)' /></column>
+            <column datatype='real' name='[Calc_Exp_Retained]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Exp_Would_Churn] * [Parameters].[P_Success_Rate]' /></column>
+            <column datatype='real' name='[Calc_Exp_Would_Churn]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Targeted_Customers] * [Calc_Avg_Prob_HR]' /></column>
+            <column datatype='real' name='[Calc_Avg_Prob_HR]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Churn_Probability] END)' /></column>
+            <column datatype='real' name='[Calc_Avg_Charge_HR]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Monthly Charge] END)' /></column>
+            <column datatype='real' name='[Calc_Net_Benefit]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Expected_Ret_Benefit] - [Calc_Campaign_Cost]' /></column>
+            <column datatype='real' name='[Calc_Expected_Ret_Benefit]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Rev_Preserved] * [Parameters].[P_Gross_Margin]' /></column>
+            <column datatype='real' name='[Calc_Rev_Preserved]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Exp_Retained] * [Calc_Avg_Charge_HR] * 12' /></column>
             <column-instance column='[Calc_Campaign_ROI]' derivation='User' name='[usr:Calc_Campaign_ROI:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='Parameters'>
+            <column datatype='real' name='[P_Contact_Cost]' param-domain-type='range' role='measure' type='quantitative' value='25'><calculation class='tableau' formula='25' /></column>
+            <column datatype='real' name='[P_Discount_Pct]' param-domain-type='range' role='measure' type='quantitative' value='0.15'><calculation class='tableau' formula='0.15' /></column>
+            <column datatype='real' name='[P_Gross_Margin]' param-domain-type='range' role='measure' type='quantitative' value='0.70'><calculation class='tableau' formula='0.70' /></column>
+            <column datatype='real' name='[P_Risk_Threshold]' param-domain-type='range' role='measure' type='quantitative' value='0.58'><calculation class='tableau' formula='0.58' /></column>
+            <column datatype='real' name='[P_Success_Rate]' param-domain-type='range' role='measure' type='quantitative' value='0.30'><calculation class='tableau' formula='0.30' /></column>
+            <column datatype='real' name='[P_Targeting_Pct]' param-domain-type='range' role='measure' type='quantitative' value='0.80'><calculation class='tableau' formula='0.80' /></column>
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
@@ -818,9 +879,19 @@
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>BREAK-EVEN SAVE RATE</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasources><datasource caption='ds_customers' name='ds_customers' />
+            <datasource name='Parameters' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Breakeven_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='IF [Calc_Avg_Prob_HR] * [Calc_Avg_Charge_HR] * 12 * ([Parameters].[P_Gross_Margin] - [Parameters].[P_Discount_Pct]) &gt; 0 THEN [Parameters].[P_Contact_Cost] / ([Calc_Avg_Prob_HR] * [Calc_Avg_Charge_HR] * 12 * ([Parameters].[P_Gross_Margin] - [Parameters].[P_Discount_Pct])) ELSE 1 END' /></column>
+            <column datatype='real' name='[Calc_Avg_Prob_HR]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Churn_Probability] END)' /></column>
+            <column datatype='real' name='[Calc_Avg_Charge_HR]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Monthly Charge] END)' /></column>
             <column-instance column='[Calc_Breakeven_Rate]' derivation='User' name='[usr:Calc_Breakeven_Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='Parameters'>
+            <column datatype='real' name='[P_Contact_Cost]' param-domain-type='range' role='measure' type='quantitative' value='25'><calculation class='tableau' formula='25' /></column>
+            <column datatype='real' name='[P_Discount_Pct]' param-domain-type='range' role='measure' type='quantitative' value='0.15'><calculation class='tableau' formula='0.15' /></column>
+            <column datatype='real' name='[P_Gross_Margin]' param-domain-type='range' role='measure' type='quantitative' value='0.70'><calculation class='tableau' formula='0.70' /></column>
+            <column datatype='real' name='[P_Risk_Threshold]' param-domain-type='range' role='measure' type='quantitative' value='0.58'><calculation class='tableau' formula='0.58' /></column>
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
@@ -846,9 +917,20 @@
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>EXPECTED RETAINED</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasources><datasource caption='ds_customers' name='ds_customers' />
+            <datasource name='Parameters' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Exp_Retained]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Exp_Would_Churn] * [Parameters].[P_Success_Rate]' /></column>
+            <column datatype='real' name='[Calc_Exp_Would_Churn]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Targeted_Customers] * [Calc_Avg_Prob_HR]' /></column>
+            <column datatype='real' name='[Calc_Targeted_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='ROUND([Calc_High_Risk_Count] * [Parameters].[P_Targeting_Pct], 0)' /></column>
+            <column datatype='integer' name='[Calc_High_Risk_Count]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Customer ID] END)' /></column>
+            <column datatype='real' name='[Calc_Avg_Prob_HR]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Churn_Probability] END)' /></column>
             <column-instance column='[Calc_Exp_Retained]' derivation='User' name='[usr:Calc_Exp_Retained:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='Parameters'>
+            <column datatype='real' name='[P_Risk_Threshold]' param-domain-type='range' role='measure' type='quantitative' value='0.58'><calculation class='tableau' formula='0.58' /></column>
+            <column datatype='real' name='[P_Success_Rate]' param-domain-type='range' role='measure' type='quantitative' value='0.30'><calculation class='tableau' formula='0.30' /></column>
+            <column datatype='real' name='[P_Targeting_Pct]' param-domain-type='range' role='measure' type='quantitative' value='0.80'><calculation class='tableau' formula='0.80' /></column>
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
@@ -874,9 +956,24 @@
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>CAMPAIGN COST</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasources><datasource caption='ds_customers' name='ds_customers' />
+            <datasource name='Parameters' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Campaign_Cost]' role='measure' type='quantitative'><calculation class='tableau' formula='([Calc_Targeted_Customers] * [Parameters].[P_Contact_Cost]) + (([Calc_Exp_Retained] + 0.20 * MAX(0, [Calc_Targeted_Customers] - [Calc_Exp_Would_Churn])) * [Calc_Avg_Charge_HR] * 12 * [Parameters].[P_Discount_Pct])' /></column>
+            <column datatype='real' name='[Calc_Targeted_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='ROUND([Calc_High_Risk_Count] * [Parameters].[P_Targeting_Pct], 0)' /></column>
+            <column datatype='integer' name='[Calc_High_Risk_Count]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Customer ID] END)' /></column>
+            <column datatype='real' name='[Calc_Exp_Retained]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Exp_Would_Churn] * [Parameters].[P_Success_Rate]' /></column>
+            <column datatype='real' name='[Calc_Exp_Would_Churn]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Targeted_Customers] * [Calc_Avg_Prob_HR]' /></column>
+            <column datatype='real' name='[Calc_Avg_Prob_HR]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Churn_Probability] END)' /></column>
+            <column datatype='real' name='[Calc_Avg_Charge_HR]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Monthly Charge] END)' /></column>
             <column-instance column='[Calc_Campaign_Cost]' derivation='User' name='[usr:Calc_Campaign_Cost:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='Parameters'>
+            <column datatype='real' name='[P_Contact_Cost]' param-domain-type='range' role='measure' type='quantitative' value='25'><calculation class='tableau' formula='25' /></column>
+            <column datatype='real' name='[P_Discount_Pct]' param-domain-type='range' role='measure' type='quantitative' value='0.15'><calculation class='tableau' formula='0.15' /></column>
+            <column datatype='real' name='[P_Risk_Threshold]' param-domain-type='range' role='measure' type='quantitative' value='0.58'><calculation class='tableau' formula='0.58' /></column>
+            <column datatype='real' name='[P_Success_Rate]' param-domain-type='range' role='measure' type='quantitative' value='0.30'><calculation class='tableau' formula='0.30' /></column>
+            <column datatype='real' name='[P_Targeting_Pct]' param-domain-type='range' role='measure' type='quantitative' value='0.80'><calculation class='tableau' formula='0.80' /></column>
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
@@ -904,10 +1001,11 @@
         <view>
           <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
-            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column datatype='string' name='[Churn Label]' role='dimension' type='nominal' />
-            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Churn Label]' derivation='None' name='[none:Churn Label:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
@@ -928,7 +1026,7 @@
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[usr:Calc_Total_Customers:qk]</rows><cols></cols>
+        <rows></rows><cols></cols>
       </table>
       <simple-id uuid='{6B15C775-F571-5C87-9E5C-5B3F880D8976}' />
     </worksheet>
@@ -940,6 +1038,10 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
             <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
@@ -973,6 +1075,8 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
             <column datatype='string' name='[Churn Reason]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Calc_Churned_Customers]' derivation='User' name='[usr:Calc_Churned_Customers:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Churn Reason]' derivation='None' name='[none:Churn Reason:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
@@ -1005,6 +1109,10 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1040,6 +1148,9 @@
             <column datatype='real' name='[Latitude]' role='measure' type='quantitative' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
             <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Longitude]' derivation='None' name='[none:Longitude:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Latitude]' derivation='None' name='[none:Latitude:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
@@ -1075,6 +1186,8 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Annual_Rev_Loss]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 1 THEN [Monthly Charge] ELSE 0 END) * 12' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Monthly Charge]' role='measure' type='quantitative' />
             <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Annual_Rev_Loss]' derivation='User' name='[usr:Calc_Annual_Rev_Loss:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1107,6 +1220,8 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Churn Category]' role='dimension' type='nominal' />
             <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Churn Category]' derivation='None' name='[none:Churn Category:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churned_Customers]' derivation='User' name='[usr:Calc_Churned_Customers:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1142,6 +1257,8 @@
             <column datatype='string' name='[Churn Reason]' role='dimension' type='nominal' />
             <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
             <column datatype='string' name='[Churn Category]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Churn Reason]' derivation='None' name='[none:Churn Reason:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churned_Customers]' derivation='User' name='[usr:Calc_Churned_Customers:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Churn Category]' derivation='None' name='[none:Churn Category:nk]' pivot='key' type='nominal' />
@@ -1177,6 +1294,8 @@
             <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
             <column datatype='string' name='[Churn Category]' role='dimension' type='nominal' />
             <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
             <column-instance column='[Churn Category]' derivation='None' name='[none:Churn Category:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churned_Customers]' derivation='User' name='[usr:Calc_Churned_Customers:qk]' pivot='key' type='quantitative' />
@@ -1212,6 +1331,10 @@
             <column datatype='integer' name='[Customer Service Calls]' role='measure' type='quantitative' />
             <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Customer Service Calls]' derivation='None' name='[none:Customer Service Calls:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
@@ -1247,6 +1370,9 @@
             <column datatype='string' name='[Age_Group]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
             <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Age_Group]' derivation='None' name='[none:Age_Group:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
@@ -1281,6 +1407,10 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1315,6 +1445,9 @@
             <column datatype='string' name='[Senior]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
             <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Senior]' derivation='None' name='[none:Senior:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
@@ -1383,7 +1516,12 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Calc_Tenure_Band_Sort]' role='dimension' type='nominal'><calculation class='tableau' formula='IF [Account Length (in months)] &lt;= 6 THEN &apos;01: 0-6 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 12 THEN &apos;02: 7-12 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 24 THEN &apos;03: 13-24 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 36 THEN &apos;04: 25-36 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 48 THEN &apos;05: 37-48 Mo&apos; ELSE &apos;06: 49+ Mo&apos; END' /></column>
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
-            <column-instance column='[Calc_Tenure_Band_Sort]' derivation='User' name='[usr:Calc_Tenure_Band_Sort:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[Account Length (in months)]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column-instance column='[Calc_Tenure_Band_Sort]' derivation='None' name='[none:Calc_Tenure_Band_Sort:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
@@ -1404,7 +1542,7 @@
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[usr:Calc_Tenure_Band_Sort:nk]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[none:Calc_Tenure_Band_Sort:nk]</cols>
       </table>
       <simple-id uuid='{01355A63-0909-577D-964B-17F0703A427F}' />
     </worksheet>
@@ -1418,6 +1556,9 @@
             <column datatype='real' name='[Latitude]' role='measure' type='quantitative' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
             <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Longitude]' derivation='None' name='[none:Longitude:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Latitude]' derivation='None' name='[none:Latitude:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
@@ -1453,6 +1594,10 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Region]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Rev_at_Risk_Annual]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Rev_at_Risk_Monthly] * 12' /></column>
+            <column datatype='real' name='[Calc_Rev_at_Risk_Monthly]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 0 THEN [Churn_Probability] * [Monthly Charge] ELSE 0 END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Churn_Probability]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Monthly Charge]' role='measure' type='quantitative' />
             <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Rev_at_Risk_Annual]' derivation='User' name='[usr:Calc_Rev_at_Risk_Annual:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1487,6 +1632,10 @@
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
             <column datatype='string' name='[State_Name]' role='dimension' type='nominal' />
             <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
             <column-instance column='[State_Name]' derivation='None' name='[none:State_Name:nk]' pivot='key' type='nominal' />
             <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
@@ -1522,6 +1671,10 @@
             <column datatype='string' name='[Payment Method]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
             <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Payment Method]' derivation='None' name='[none:Payment Method:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
@@ -1556,6 +1709,10 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Unlimited Data Plan]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Unlimited Data Plan]' derivation='None' name='[none:Unlimited Data Plan:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1591,6 +1748,9 @@
             <column datatype='string' name='[Intl Active]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
             <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Intl Plan]' derivation='None' name='[none:Intl Plan:nk]' pivot='key' type='nominal' />
             <column-instance column='[Intl Active]' derivation='None' name='[none:Intl Active:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
@@ -1626,6 +1786,10 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='integer' name='[Number of Customers in Group]' role='measure' type='quantitative' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Number of Customers in Group]' derivation='None' name='[none:Number of Customers in Group:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1659,7 +1823,12 @@
             <column datatype='string' name='[Calc_Tenure_Band_Sort]' role='dimension' type='nominal'><calculation class='tableau' formula='IF [Account Length (in months)] &lt;= 6 THEN &apos;01: 0-6 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 12 THEN &apos;02: 7-12 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 24 THEN &apos;03: 13-24 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 36 THEN &apos;04: 25-36 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 48 THEN &apos;05: 37-48 Mo&apos; ELSE &apos;06: 49+ Mo&apos; END' /></column>
             <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
-            <column-instance column='[Calc_Tenure_Band_Sort]' derivation='User' name='[usr:Calc_Tenure_Band_Sort:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[Account Length (in months)]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column-instance column='[Calc_Tenure_Band_Sort]' derivation='None' name='[none:Calc_Tenure_Band_Sort:nk]' pivot='key' type='nominal' />
             <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1681,7 +1850,7 @@
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[none:Contract Type:nk]</rows><cols>[ds_customers].[usr:Calc_Tenure_Band_Sort:nk]</cols>
+        <rows>[ds_customers].[none:Contract Type:nk]</rows><cols>[ds_customers].[none:Calc_Tenure_Band_Sort:nk]</cols>
       </table>
       <simple-id uuid='{4F51F507-6B72-56C3-81FB-E3FA04FEBA4A}' />
     </worksheet>
@@ -1693,6 +1862,8 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Annual_Rev_Loss]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 1 THEN [Monthly Charge] ELSE 0 END) * 12' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Monthly Charge]' role='measure' type='quantitative' />
             <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Annual_Rev_Loss]' derivation='User' name='[usr:Calc_Annual_Rev_Loss:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1725,6 +1896,8 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Region]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Annual_Rev_Loss]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 1 THEN [Monthly Charge] ELSE 0 END) * 12' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Monthly Charge]' role='measure' type='quantitative' />
             <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Annual_Rev_Loss]' derivation='User' name='[usr:Calc_Annual_Rev_Loss:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1759,6 +1932,10 @@
             <column datatype='string' name='[Risk_Segment]' role='dimension' type='nominal' />
             <column datatype='string' name='[Value_Segment]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Rev_at_Risk_Annual]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Rev_at_Risk_Monthly] * 12' /></column>
+            <column datatype='real' name='[Calc_Rev_at_Risk_Monthly]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 0 THEN [Churn_Probability] * [Monthly Charge] ELSE 0 END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Churn_Probability]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Monthly Charge]' role='measure' type='quantitative' />
             <column-instance column='[Risk_Segment]' derivation='None' name='[none:Risk_Segment:nk]' pivot='key' type='nominal' />
             <column-instance column='[Value_Segment]' derivation='None' name='[none:Value_Segment:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Rev_at_Risk_Annual]' derivation='User' name='[usr:Calc_Rev_at_Risk_Annual:qk]' pivot='key' type='quantitative' />
@@ -1789,12 +1966,17 @@
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Avg CLV by Customer Segment</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasources><datasource caption='ds_customers' name='ds_customers' />
+            <datasource name='Parameters' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='real' name='[Calc_CLV_Avg]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG([Monthly Charge] * [Parameters].[P_Gross_Margin] * 24)' /></column>
             <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Monthly Charge]' role='measure' type='quantitative' />
             <column-instance column='[Calc_CLV_Avg]' derivation='User' name='[usr:Calc_CLV_Avg:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='Parameters'>
+            <column datatype='real' name='[P_Gross_Margin]' param-domain-type='range' role='measure' type='quantitative' value='0.70'><calculation class='tableau' formula='0.70' /></column>
           </datasource-dependencies>
           <aggregation value='true' />
         </view>
@@ -1825,6 +2007,10 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='integer' name='[Customer Service Calls]' role='measure' type='quantitative' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Customer Service Calls]' derivation='None' name='[none:Customer Service Calls:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1858,6 +2044,10 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Data_Usage_Tier]' role='dimension' type='nominal' />
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
             <column-instance column='[Data_Usage_Tier]' derivation='None' name='[none:Data_Usage_Tier:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -1924,7 +2114,10 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Calc_Bill_Shock]' role='dimension' type='nominal'><calculation class='tableau' formula='IF [Intl_Active_No_Plan] = &apos;Yes&apos; AND [Extra International Charges] &gt; 0 THEN &apos;Bill Shock Risk&apos; ELSE &apos;Standard&apos; END' /></column>
             <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
-            <column-instance column='[Calc_Bill_Shock]' derivation='User' name='[usr:Calc_Bill_Shock:nk]' pivot='key' type='nominal' />
+            <column datatype='string' name='[Intl_Active_No_Plan]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Extra International Charges]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column-instance column='[Calc_Bill_Shock]' derivation='None' name='[none:Calc_Bill_Shock:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
           <aggregation value='true' />
@@ -1940,12 +2133,12 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[usr:Calc_Bill_Shock:nk]' />
+              <color column='[ds_customers].[none:Calc_Bill_Shock:nk]' />
               <text column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[usr:Calc_Total_Customers:qk]</rows><cols>[ds_customers].[usr:Calc_Bill_Shock:nk]</cols>
+        <rows>[ds_customers].[usr:Calc_Total_Customers:qk]</rows><cols>[ds_customers].[none:Calc_Bill_Shock:nk]</cols>
       </table>
       <simple-id uuid='{8C420F57-8F64-5B8A-9724-5E0759F6408D}' />
     </worksheet>
@@ -1959,6 +2152,10 @@
             <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
             <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
             <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column datatype='integer' name='[Monthly Charge]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Calc_Avg_Monthly_Rev]' derivation='User' name='[usr:Calc_Avg_Monthly_Rev:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
@@ -1995,6 +2192,7 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='real' name='[Calc_Total_MRR_All]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Monthly Charge])' /></column>
             <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Monthly Charge]' role='measure' type='quantitative' />
             <column-instance column='[Calc_Total_MRR_All]' derivation='User' name='[usr:Calc_Total_MRR_All:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
           </datasource-dependencies>
@@ -2199,6 +2397,7 @@
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Risk_Segment]' role='dimension' type='nominal' />
             <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Risk_Segment]' derivation='None' name='[none:Risk_Segment:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
           </datasource-dependencies>
@@ -2409,6 +2608,10 @@
             <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column datatype='string' name='[Risk_Segment]' role='dimension' type='nominal' />
             <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Rev_at_Risk_Monthly]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 0 THEN [Churn_Probability] * [Monthly Charge] ELSE 0 END)' /></column>
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Churn_Probability]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Monthly Charge]' role='measure' type='quantitative' />
             <column-instance column='[Calc_Rev_at_Risk_Annual]' derivation='User' name='[usr:Calc_Rev_at_Risk_Annual:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Customer ID]' derivation='None' name='[none:Customer ID:nk]' pivot='key' type='nominal' />
             <column-instance column='[Risk_Segment]' derivation='None' name='[none:Risk_Segment:nk]' pivot='key' type='nominal' />
@@ -2440,14 +2643,21 @@
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Risk Exposure by Segment &amp; Value</run></formatted-text></title></layout-options>
       <table>
         <view>
-          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasources><datasource caption='ds_customers' name='ds_customers' />
+            <datasource name='Parameters' /></datasources>
           <datasource-dependencies datasource='ds_customers'>
             <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
             <column datatype='integer' name='[Calc_High_Risk_Count]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Customer ID] END)' /></column>
             <column datatype='string' name='[Value_Segment]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Churn_Flag]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Churn_Probability]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
             <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
             <column-instance column='[Calc_High_Risk_Count]' derivation='User' name='[usr:Calc_High_Risk_Count:qk]' pivot='key' type='quantitative' />
             <column-instance column='[Value_Segment]' derivation='None' name='[none:Value_Segment:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <datasource-dependencies datasource='Parameters'>
+            <column datatype='real' name='[P_Risk_Threshold]' param-domain-type='range' role='measure' type='quantitative' value='0.58'><calculation class='tableau' formula='0.58' /></column>
           </datasource-dependencies>
           <aggregation value='true' />
         </view>

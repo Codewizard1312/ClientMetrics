@@ -30,7 +30,7 @@ KPI_SPECS = [
 
 # (name, title, ds, cols, rows, mark, color_hex, color_field, size_field, label_field)
 CHART_SPECS = [
-    ("Exec Churn Split", "Churn vs Retained Customers", "ds_customers", "", "[ds_customers].[Calc_Total_Customers]", "Pie", CYAN, "[Churn Label]", "[Calc_Total_Customers]", "[Calc_Total_Customers]"),
+    ("Exec Churn Split", "Churn vs Retained Customers", "ds_customers", "", "", "Pie", CYAN, "[Churn Label]", "[Calc_Total_Customers]", "[Calc_Total_Customers]"),
     ("Exec Churn by Segment", "Churn Rate by Customer Segment", "ds_customers", "[ds_customers].[Calc_Churn_Rate]", "[ds_customers].[Customer_Segment]", "Bar", RED, "[Calc_Churn_Rate]", "", "[Calc_Churn_Rate]"),
     ("Exec Top Reasons", "Top Churn Reasons (Post-Churn)", "ds_customers", "[ds_customers].[Calc_Churned_Customers]", "[ds_customers].[Churn Reason]", "Bar", AMBER, "", "", "[Calc_Churned_Customers]"),
     ("Exec Contract Churn", "Churn Rate by Contract Type", "ds_customers", "[ds_customers].[Contract Type]", "[ds_customers].[Calc_Churn_Rate]", "Bar", CYAN, "[Contract Type]", "", "[Calc_Churn_Rate]"),
