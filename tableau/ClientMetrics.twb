@@ -45,7 +45,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ClientMetrics_Customers.hyper' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/ClientMetrics_Customers.hyper' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/ClientMetrics_Customers.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -289,13 +289,13 @@
       <column caption='Tenure Band Label' datatype='string' name='[Calc_Tenure_Band_Sort]' role='dimension' type='nominal'>
         <calculation class='tableau' formula='IF [Account Length (in months)] &lt;= 6 THEN &apos;01: 0-6 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 12 THEN &apos;02: 7-12 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 24 THEN &apos;03: 13-24 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 36 THEN &apos;04: 25-36 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 48 THEN &apos;05: 37-48 Mo&apos; ELSE &apos;06: 49+ Mo&apos; END' />
       </column>
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption='Model Comparison' inline='true' name='ds_model_comp' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ClientMetrics_Model_Comparison.hyper' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/ClientMetrics_Model_Comparison.hyper' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/ClientMetrics_Model_Comparison.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -313,13 +313,13 @@
       <column caption='Best_Params' datatype='string' name='[Best_Params]' role='dimension' type='nominal' />
       <column caption='Is_Selected' datatype='string' name='[Is_Selected]' role='dimension' type='nominal' />
 
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption='ROC Curves' inline='true' name='ds_roc' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ClientMetrics_ROC_Curves.hyper' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/ClientMetrics_ROC_Curves.hyper' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/ClientMetrics_ROC_Curves.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -330,13 +330,13 @@
       <column caption='TPR' datatype='real' name='[TPR]' role='measure' type='quantitative' />
       <column caption='ROC_AUC' datatype='real' name='[ROC_AUC]' role='measure' type='quantitative' />
 
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption='TreeSHAP Importance' inline='true' name='ds_fi' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ClientMetrics_Feature_Importance.hyper' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/ClientMetrics_Feature_Importance.hyper' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/ClientMetrics_Feature_Importance.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -349,13 +349,13 @@
       <column caption='Mean_Signed_SHAP_Retained' datatype='real' name='[Mean_Signed_SHAP_Retained]' role='measure' type='quantitative' />
       <column caption='Rank' datatype='integer' name='[Rank]' role='measure' type='quantitative' />
 
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption='Confusion Matrix' inline='true' name='ds_cm' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ClientMetrics_Confusion_Matrix.hyper' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/ClientMetrics_Confusion_Matrix.hyper' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/ClientMetrics_Confusion_Matrix.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -367,13 +367,13 @@
       <column caption='Outcome' datatype='string' name='[Outcome]' role='dimension' type='nominal' />
       <column caption='Count' datatype='integer' name='[Count]' role='measure' type='quantitative' />
 
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption='Calibration Curve' inline='true' name='ds_cal' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ClientMetrics_Calibration.hyper' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/ClientMetrics_Calibration.hyper' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/ClientMetrics_Calibration.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -383,13 +383,13 @@
       <column caption='Mean_Predicted_Prob' datatype='real' name='[Mean_Predicted_Prob]' role='measure' type='quantitative' />
       <column caption='Fraction_Positives' datatype='real' name='[Fraction_Positives]' role='measure' type='quantitative' />
 
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption='Retention Scenarios' inline='true' name='ds_scenarios' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ClientMetrics_Scenarios.hyper' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/ClientMetrics_Scenarios.hyper' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/ClientMetrics_Scenarios.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -421,13 +421,13 @@
       <column caption='Break_Even_Success_Rate' datatype='real' name='[Break_Even_Success_Rate]' role='measure' type='quantitative' />
       <column caption='Within_Budget' datatype='string' name='[Within_Budget]' role='dimension' type='nominal' />
 
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption='Sensitivity Matrix' inline='true' name='ds_sensitivity' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ClientMetrics_Sensitivity.hyper' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/ClientMetrics_Sensitivity.hyper' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/ClientMetrics_Sensitivity.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -440,13 +440,13 @@
       <column caption='Total_Cost' datatype='real' name='[Total_Cost]' role='measure' type='quantitative' />
       <column caption='Revenue_Preserved_12m' datatype='real' name='[Revenue_Preserved_12m]' role='measure' type='quantitative' />
 
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption='Strategic Recommendations' inline='true' name='ds_recs' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ClientMetrics_Recommendations.hyper' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/ClientMetrics_Recommendations.hyper' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/ClientMetrics_Recommendations.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -463,13 +463,13 @@
       <column caption='Action_Plan' datatype='string' name='[Action_Plan]' role='dimension' type='nominal' />
       <column caption='Strategic_Outcome' datatype='string' name='[Strategic_Outcome]' role='dimension' type='nominal' />
 
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
     <datasource caption='KMeans Clusters' inline='true' name='ds_clusters' version='18.1'>
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ClientMetrics_Clusters.hyper' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/ClientMetrics_Clusters.hyper' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/ClientMetrics_Clusters.hyper' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -484,7 +484,7 @@
       <column caption='Avg_Intl_Mins' datatype='real' name='[Avg_Intl_Mins]' role='measure' type='quantitative' />
       <column caption='Avg_GB' datatype='real' name='[Avg_GB]' role='measure' type='quantitative' />
 
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>
   </datasources>
   <actions>
@@ -1944,76 +1944,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  01 Executive Command Center</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Executive KPI overview, churn split, top drivers &amp; revenue exposure  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='10667' id='14' name='KPI Total Customers' w='10312' x='12875' y='8444'>
@@ -2068,76 +2044,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  02 Churn Intelligence</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Root-cause post-churn analysis distinct from pre-churn ML predictors  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='43333' id='14' name='Churn Category Treemap' w='42500' x='12875' y='8444'>
@@ -2162,76 +2114,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  03 Customer Demographics</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Age, gender, senior citizen &amp; tenure profiles with sample counts  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='43333' id='14' name='Demo Age Group Churn' w='28125' x='12875' y='8444'>
@@ -2259,76 +2187,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  04 Geographic Intelligence</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>50 US states + DC mapped cleanly (0 unmatched postal codes)  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='55556' id='14' name='Geo US Map' w='53750' x='12875' y='8444'>
@@ -2350,76 +2254,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  05 Contract &amp; Subscription</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Contract commitment, payment channel, data plans, intl &amp; groups  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='43333' id='14' name='Cont Payment Method' w='28125' x='12875' y='8444'>
@@ -2447,76 +2327,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  06 Revenue &amp; Financial</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>CFO view: actual MRR, annualized churn loss, CLV &amp; predicted risk  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='10667' id='14' name='KPI Active MRR' w='20625' x='12875' y='8444'>
@@ -2553,76 +2409,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  07 Service Performance</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Support call cliff, data usage, overage fees &amp; intl bill shock  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='43333' id='14' name='Svc Call Cliff' w='42500' x='12875' y='8444'>
@@ -2647,76 +2479,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  08 Customer Segmentation</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Rule-based 7-segment taxonomy compared with K-Means (k=4)  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='48889' id='14' name='Seg Value Risk Matrix' w='45000' x='12875' y='8444'>
@@ -2738,76 +2546,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  09 Predictive Churn ML</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Leakage-free 5-model benchmark, ROC curves, confusion matrix &amp; TreeSHAP  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='43333' id='14' name='ML Model Comparison' w='28125' x='12875' y='8444'>
@@ -2835,76 +2619,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  10 Retention Simulator</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>SIMULATED what-if retention scenarios &amp; sensitivity matrix (non-causal)  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='10667' id='14' name='KPI Sim Retained' w='16250' x='12875' y='8444'>
@@ -2941,76 +2701,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  11 Strategic Recommendations</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Impact vs effort prioritization matrix &amp; department roadmap  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='89333' id='14' name='Rec Impact Effort' w='41250' x='12875' y='8444'>
@@ -3029,76 +2765,52 @@
           <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  12 Customer 360</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Anonymized high-risk active watchlist with churn probabilities &amp; drivers  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='2' type-v2='dashboard-object' w='11250' x='625' y='8444'>
-          <button action='tabdoc:goto-sheet window-id="{01 Executive Command Center}"'>
-            <button-visual-state><caption>01 Executive</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>01 Executive</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='3' type-v2='dashboard-object' w='11250' x='625' y='15556'>
-          <button action='tabdoc:goto-sheet window-id="{02 Churn Intelligence}"'>
-            <button-visual-state><caption>02 Churn Drivers</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='3' type-v2='text' w='11250' x='625' y='15556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>02 Churn Drivers</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='4' type-v2='dashboard-object' w='11250' x='625' y='22667'>
-          <button action='tabdoc:goto-sheet window-id="{03 Customer Demographics}"'>
-            <button-visual-state><caption>03 Demographics</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='4' type-v2='text' w='11250' x='625' y='22667'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>03 Demographics</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='5' type-v2='dashboard-object' w='11250' x='625' y='29778'>
-          <button action='tabdoc:goto-sheet window-id="{04 Geographic Intelligence}"'>
-            <button-visual-state><caption>04 Geography</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='5' type-v2='text' w='11250' x='625' y='29778'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>04 Geography</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='6' type-v2='dashboard-object' w='11250' x='625' y='36889'>
-          <button action='tabdoc:goto-sheet window-id="{05 Contract &amp; Subscription}"'>
-            <button-visual-state><caption>05 Contracts</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='6' type-v2='text' w='11250' x='625' y='36889'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>05 Contracts</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='7' type-v2='dashboard-object' w='11250' x='625' y='44000'>
-          <button action='tabdoc:goto-sheet window-id="{06 Revenue &amp; Financial}"'>
-            <button-visual-state><caption>06 Revenue / CFO</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='7' type-v2='text' w='11250' x='625' y='44000'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>06 Revenue / CFO</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='8' type-v2='dashboard-object' w='11250' x='625' y='51111'>
-          <button action='tabdoc:goto-sheet window-id="{07 Service Performance}"'>
-            <button-visual-state><caption>07 Service</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='8' type-v2='text' w='11250' x='625' y='51111'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>07 Service</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='9' type-v2='dashboard-object' w='11250' x='625' y='58222'>
-          <button action='tabdoc:goto-sheet window-id="{08 Customer Segmentation}"'>
-            <button-visual-state><caption>08 Segmentation</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='9' type-v2='text' w='11250' x='625' y='58222'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>08 Segmentation</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='10' type-v2='dashboard-object' w='11250' x='625' y='65333'>
-          <button action='tabdoc:goto-sheet window-id="{09 Predictive Churn ML}"'>
-            <button-visual-state><caption>09 Predictive ML</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='10' type-v2='text' w='11250' x='625' y='65333'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>09 Predictive ML</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='11' type-v2='dashboard-object' w='11250' x='625' y='72444'>
-          <button action='tabdoc:goto-sheet window-id="{10 Retention Simulator}"'>
-            <button-visual-state><caption>10 Simulator</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='11' type-v2='text' w='11250' x='625' y='72444'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>10 Simulator</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='12' type-v2='dashboard-object' w='11250' x='625' y='79556'>
-          <button action='tabdoc:goto-sheet window-id="{11 Strategic Recommendations}"'>
-            <button-visual-state><caption>11 Strategy</caption><format attr='background-color' value='#172033' /><format attr='color' value='#94a3b8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='12' type-v2='text' w='11250' x='625' y='79556'>
+          <formatted-text><run bold='false' fontalignment='0' fontcolor='#94a3b8' fontsize='9'>11 Strategy</run></formatted-text>
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
-        <zone h='5778' id='13' type-v2='dashboard-object' w='11250' x='625' y='86667'>
-          <button action='tabdoc:goto-sheet window-id="{12 Customer 360}"'>
-            <button-visual-state><caption>12 Customer 360</caption><format attr='background-color' value='#1e3a5f' /><format attr='color' value='#38bdf8' /><format attr='font-size' value='9' /></button-visual-state>
-          </button>
+        <zone h='5778' id='13' type-v2='text' w='11250' x='625' y='86667'>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='9'>▸ 12 Customer 360</run></formatted-text>
           <zone-style><format attr='background-color' value='#1e3a5f' /><format attr='margin' value='2' /><format attr='border-color' value='#38bdf8' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='10667' id='14' name='KPI High Risk Count' w='27500' x='12875' y='8444'>

@@ -31,7 +31,7 @@ def build_hyper_ds(ds_name, caption, hyper_file, df, extra_calcs=""):
       <connection class='federated'>
         <named-connections>
           <named-connection caption='{q(hyper_file)}' name='hyper_0'>
-            <connection class='hyper' dbname='Data/Extracts/{hyper_file}' schema='Extract' tablename='Extract' username='tableau_internal_user' />
+            <connection authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Extracts/{hyper_file}' default-settings='yes' port='' sslmode='' username='tableau_internal_user' />
           </named-connection>
         </named-connections>
         <relation connection='hyper_0' name='Extract' table='[Extract].[Extract]' type='table' />
@@ -39,7 +39,7 @@ def build_hyper_ds(ds_name, caption, hyper_file, df, extra_calcs=""):
       <aliases enabled='yes' />
 {chr(10).join(cols)}
 {extra_calcs}
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>"""
 
 
@@ -147,11 +147,10 @@ def build_workbook():
         for i, (tgt, lbl) in enumerate(NAV_ITEMS):
             cur = (tgt == dname)
             bg, tc = ("#1e3a5f", CYAN) if cur else (BG_CARD, TEXT_SECONDARY)
-            btn = (f"          <button action='tabdoc:goto-sheet window-id=\"{{{q(tgt)}}}\"'>\n"
-                   f"            <button-visual-state><caption>{q(lbl)}</caption>"
-                   f"<format attr='background-color' value='{bg}' /><format attr='color' value='{tc}' /><format attr='font-size' value='9' /></button-visual-state>\n"
-                   f"          </button>\n" + zstyle(bg, CYAN if cur else BORDER, "1"))
-            zs.append(zone(zid, 10, 76 + i * 64, 180, 52, ztype="dashboard-object", inner=btn)); zid += 1
+            nav_txt = (f"          <formatted-text><run bold='{'true' if cur else 'false'}' fontalignment='0' "
+                       f"fontcolor='{tc}' fontsize='9'>{q(('▸ ' if cur else '') + lbl)}</run></formatted-text>\n"
+                       + zstyle(bg, CYAN if cur else BORDER, "1"))
+            zs.append(zone(zid, 10, 76 + i * 64, 180, 52, ztype="text", inner=nav_txt)); zid += 1
         for wname, x, y, w, h in c_zones:
             zs.append(zone(zid, x, y, w, h, name=wname, inner=zstyle(BG_CARD, BORDER, "1"))); zid += 1
         db_xml.append(f"""    <dashboard name='{q(dname)}'>
