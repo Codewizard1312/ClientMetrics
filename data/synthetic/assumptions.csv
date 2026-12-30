@@ -1,0 +1,10 @@
+Parameter,Display_Value,Numeric_Value,Classification,Rationale_and_Notes
+Gross Margin,70%,0.70,Synthetic Assumption,Industry telecom benchmark (65-75%).
+Cost to Serve (COGS),30%,0.30,Synthetic Assumption,Complement of Gross Margin.
+Customer Acquisition Cost (CAC),$350,350,Synthetic Assumption,Estimated blended acquisition cost per telecom subscriber.
+Retention Contact Cost,$25,25,Synthetic Assumption,Blended outreach cost per targeted account.
+Discount Duration,12 Months,12,Synthetic Assumption,Duration of loyalty credit in simulation.
+Forward CLV Horizon,24 Months,24,Synthetic Assumption,Estimated CLV = MRR * 0.70 * 24.
+Non-Churner Discount Leakage,20%,0.20,Synthetic Assumption,Share of non-churning targeted pool also claiming discount.
+Optimal F1 Threshold,0.58,0.58,Model-Derived,Hold-out F1 optimal probability cutoff.
+Causal Disclaimer,Non-Causal,N/A,Methodology Guardrail,Campaign save rates require A/B holdout validation before scaling.

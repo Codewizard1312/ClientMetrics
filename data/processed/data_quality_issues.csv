@@ -1,0 +1,13 @@
+Issue_ID,Column,Issue_Type,Affected_Rows,Severity,Action_Taken
+DQ-001,Customer ID,Duplicate Check,0,Pass,"Verified 100% unique primary keys (6,687 / 6,687)."
+DQ-002,Phone Number,Duplicate Values,20,Low,10 phone numbers appear twice (20 rows); flagged via Duplicate_Phone_Flag and masked as XXX-last4 for PII hygiene.
+DQ-003,Churn Category / Churn Reason,Missing Values (Churned),27,Medium,Imputed as 'Not Recorded' for churned rows and 'Active Customer' for retained rows; original blanks preserved in Raw_Customers.
+DQ-004,Churn Category / Churn Reason,Structural Nulls (Retained),4891,Info,Expected nulls for active/retained customers; labeled 'Active Customer' in cleaned dataset.
+DQ-005,Intl Plan,Inconsistent Casing,6687,Low,Standardized lowercase 'yes'/'no' to Title Case 'Yes'/'No' to match all other boolean fields.
+DQ-006,Age vs Under 30,Cross-Field Logic Check,0,Pass,Verified 0 inconsistencies (Age < 30 matches Under 30 = 'Yes' identically).
+DQ-007,Age vs Senior,Cross-Field Logic Check,0,Pass,Verified 0 inconsistencies (Age >= 65 matches Senior = 'Yes' identically).
+DQ-008,Group vs Number of Customers in Group,Cross-Field Logic Check,0,Pass,"Verified 0 inconsistencies (Group=No -> 0, Group=Yes -> 2..6)."
+DQ-009,State,Geographic Validation,0,Pass,All 51 unique codes (50 US states + District of Columbia) matched cleanly.
+DQ-010,Unlimited Data Plan vs Extra Data Charges,Billing Logic Check,0,Pass,Verified 0 customers on Unlimited Data Plan incurred Extra Data Charges.
+DQ-011,Total Charges vs Tenure*Monthly,Variance Observation,24,Info,"Median abs variance is $8.00 (max $61.00), reflecting normal rounding/proration/plan changes."
+DQ-012,Intl Plan vs Intl Active,Commercial Finding,2097,Info,"2,097 customers are internationally active without an Intl Plan (pay-as-you-go bill-shock & upsell candidate)."

@@ -1,0 +1,525 @@
+Model,FPR,TPR,ROC_AUC
+Logistic Regression,0.0,0.0,0.9421
+Logistic Regression,0.0,0.00279,0.9421
+Logistic Regression,0.00102,0.3454,0.9421
+Logistic Regression,0.00306,0.37883,0.9421
+Logistic Regression,0.00409,0.38719,0.9421
+Logistic Regression,0.00613,0.43454,0.9421
+Logistic Regression,0.00715,0.45961,0.9421
+Logistic Regression,0.00715,0.48747,0.9421
+Logistic Regression,0.00817,0.51253,0.9421
+Logistic Regression,0.01021,0.51532,0.9421
+Logistic Regression,0.01124,0.53482,0.9421
+Logistic Regression,0.01226,0.5376,0.9421
+Logistic Regression,0.0143,0.55432,0.9421
+Logistic Regression,0.01532,0.55432,0.9421
+Logistic Regression,0.01634,0.56546,0.9421
+Logistic Regression,0.01839,0.58217,0.9421
+Logistic Regression,0.01941,0.59053,0.9421
+Logistic Regression,0.02145,0.5961,0.9421
+Logistic Regression,0.02247,0.60724,0.9421
+Logistic Regression,0.02247,0.61003,0.9421
+Logistic Regression,0.02349,0.6156,0.9421
+Logistic Regression,0.02451,0.62396,0.9421
+Logistic Regression,0.02656,0.6351,0.9421
+Logistic Regression,0.0286,0.64903,0.9421
+Logistic Regression,0.02962,0.65738,0.9421
+Logistic Regression,0.03166,0.66017,0.9421
+Logistic Regression,0.03473,0.66017,0.9421
+Logistic Regression,0.03575,0.66852,0.9421
+Logistic Regression,0.03677,0.67409,0.9421
+Logistic Regression,0.03779,0.67967,0.9421
+Logistic Regression,0.03882,0.68802,0.9421
+Logistic Regression,0.03984,0.69359,0.9421
+Logistic Regression,0.03984,0.70752,0.9421
+Logistic Regression,0.04086,0.71031,0.9421
+Logistic Regression,0.0429,0.71309,0.9421
+Logistic Regression,0.04392,0.71588,0.9421
+Logistic Regression,0.04494,0.72145,0.9421
+Logistic Regression,0.04597,0.72423,0.9421
+Logistic Regression,0.04699,0.72423,0.9421
+Logistic Regression,0.04801,0.72702,0.9421
+Logistic Regression,0.04903,0.72981,0.9421
+Logistic Regression,0.05005,0.73816,0.9421
+Logistic Regression,0.05107,0.74095,0.9421
+Logistic Regression,0.05209,0.74373,0.9421
+Logistic Regression,0.05209,0.7493,0.9421
+Logistic Regression,0.0572,0.75487,0.9421
+Logistic Regression,0.06129,0.75766,0.9421
+Logistic Regression,0.06231,0.76323,0.9421
+Logistic Regression,0.06333,0.76602,0.9421
+Logistic Regression,0.06435,0.7688,0.9421
+Logistic Regression,0.06537,0.77716,0.9421
+Logistic Regression,0.06742,0.77716,0.9421
+Logistic Regression,0.06946,0.7883,0.9421
+Logistic Regression,0.0715,0.79109,0.9421
+Logistic Regression,0.07252,0.79387,0.9421
+Logistic Regression,0.07354,0.79666,0.9421
+Logistic Regression,0.07457,0.79944,0.9421
+Logistic Regression,0.07457,0.81058,0.9421
+Logistic Regression,0.08172,0.81337,0.9421
+Logistic Regression,0.08274,0.81616,0.9421
+Logistic Regression,0.08989,0.81894,0.9421
+Logistic Regression,0.09193,0.82173,0.9421
+Logistic Regression,0.09397,0.82451,0.9421
+Logistic Regression,0.09806,0.82451,0.9421
+Logistic Regression,0.10827,0.8273,0.9421
+Logistic Regression,0.11032,0.83008,0.9421
+Logistic Regression,0.11542,0.83287,0.9421
+Logistic Regression,0.12053,0.83844,0.9421
+Logistic Regression,0.12155,0.84123,0.9421
+Logistic Regression,0.12155,0.84401,0.9421
+Logistic Regression,0.12257,0.85237,0.9421
+Logistic Regression,0.1236,0.85515,0.9421
+Logistic Regression,0.12462,0.86072,0.9421
+Logistic Regression,0.12564,0.86908,0.9421
+Logistic Regression,0.13177,0.88022,0.9421
+Logistic Regression,0.14402,0.88301,0.9421
+Logistic Regression,0.14505,0.88301,0.9421
+Logistic Regression,0.14913,0.88579,0.9421
+Logistic Regression,0.15015,0.89136,0.9421
+Logistic Regression,0.15117,0.89415,0.9421
+Logistic Regression,0.15424,0.89694,0.9421
+Logistic Regression,0.15628,0.89972,0.9421
+Logistic Regression,0.15628,0.90251,0.9421
+Logistic Regression,0.16139,0.90529,0.9421
+Logistic Regression,0.17875,0.90808,0.9421
+Logistic Regression,0.19918,0.91365,0.9421
+Logistic Regression,0.20429,0.91643,0.9421
+Logistic Regression,0.2094,0.91922,0.9421
+Logistic Regression,0.238,0.91922,0.9421
+Logistic Regression,0.23902,0.92201,0.9421
+Logistic Regression,0.24617,0.92479,0.9421
+Logistic Regression,0.24821,0.92758,0.9421
+Logistic Regression,0.25128,0.93036,0.9421
+Logistic Regression,0.25536,0.93315,0.9421
+Logistic Regression,0.25536,0.93593,0.9421
+Logistic Regression,0.25638,0.93872,0.9421
+Logistic Regression,0.26047,0.9415,0.9421
+Logistic Regression,0.26558,0.94429,0.9421
+Logistic Regression,0.27988,0.94708,0.9421
+Logistic Regression,0.30848,0.94986,0.9421
+Logistic Regression,0.34321,0.95265,0.9421
+Logistic Regression,0.36261,0.95265,0.9421
+Logistic Regression,0.36874,0.95543,0.9421
+Logistic Regression,0.37487,0.95822,0.9421
+Logistic Regression,0.38815,0.961,0.9421
+Logistic Regression,0.3953,0.96379,0.9421
+Logistic Regression,0.39632,0.96657,0.9421
+Logistic Regression,0.39632,0.96936,0.9421
+Logistic Regression,0.41982,0.97214,0.9421
+Logistic Regression,0.42594,0.97493,0.9421
+Logistic Regression,0.44229,0.97772,0.9421
+Logistic Regression,0.4525,0.9805,0.9421
+Logistic Regression,0.49847,0.98329,0.9421
+Logistic Regression,0.52094,0.98329,0.9421
+Logistic Regression,0.54443,0.98607,0.9421
+Logistic Regression,0.55465,0.98886,0.9421
+Logistic Regression,0.58018,0.99164,0.9421
+Logistic Regression,0.73647,0.99443,0.9421
+Logistic Regression,0.75281,0.99721,0.9421
+Logistic Regression,1.0,1.0,0.9421
+Decision Tree,0.0,0.0,0.9253
+Decision Tree,0.00102,0.40947,0.9253
+Decision Tree,0.00102,0.45682,0.9253
+Decision Tree,0.00102,0.47075,0.9253
+Decision Tree,0.00204,0.49861,0.9253
+Decision Tree,0.0143,0.58496,0.9253
+Decision Tree,0.02349,0.64345,0.9253
+Decision Tree,0.04188,0.6546,0.9253
+Decision Tree,0.04699,0.66295,0.9253
+Decision Tree,0.05312,0.68524,0.9253
+Decision Tree,0.06027,0.71588,0.9253
+Decision Tree,0.06435,0.72981,0.9253
+Decision Tree,0.07661,0.78552,0.9253
+Decision Tree,0.08376,0.78552,0.9253
+Decision Tree,0.09602,0.80223,0.9253
+Decision Tree,0.11134,0.81337,0.9253
+Decision Tree,0.12155,0.81894,0.9253
+Decision Tree,0.13177,0.83565,0.9253
+Decision Tree,0.143,0.84401,0.9253
+Decision Tree,0.15832,0.84958,0.9253
+Decision Tree,0.16241,0.86072,0.9253
+Decision Tree,0.16752,0.88022,0.9253
+Decision Tree,0.18386,0.88858,0.9253
+Decision Tree,0.19612,0.89694,0.9253
+Decision Tree,0.20735,0.89694,0.9253
+Decision Tree,0.21246,0.90808,0.9253
+Decision Tree,0.22472,0.91086,0.9253
+Decision Tree,0.24719,0.92201,0.9253
+Decision Tree,0.26353,0.92201,0.9253
+Decision Tree,0.28294,0.92201,0.9253
+Decision Tree,0.29826,0.92479,0.9253
+Decision Tree,0.31052,0.92479,0.9253
+Decision Tree,0.32891,0.92758,0.9253
+Decision Tree,0.37283,0.94708,0.9253
+Decision Tree,0.39428,0.94708,0.9253
+Decision Tree,0.40143,0.94708,0.9253
+Decision Tree,0.42186,0.95265,0.9253
+Decision Tree,0.43412,0.95265,0.9253
+Decision Tree,0.45046,0.95543,0.9253
+Decision Tree,0.46067,0.95822,0.9253
+Decision Tree,0.47191,0.96379,0.9253
+Decision Tree,0.48212,0.96379,0.9253
+Decision Tree,0.50562,0.96379,0.9253
+Decision Tree,1.0,1.0,0.9253
+Random Forest,0.0,0.0,0.9444
+Random Forest,0.0,0.00279,0.9444
+Random Forest,0.00102,0.19499,0.9444
+Random Forest,0.00204,0.24513,0.9444
+Random Forest,0.00306,0.32312,0.9444
+Random Forest,0.00306,0.33705,0.9444
+Random Forest,0.00409,0.35376,0.9444
+Random Forest,0.00613,0.4039,0.9444
+Random Forest,0.00715,0.4234,0.9444
+Random Forest,0.00817,0.43733,0.9444
+Random Forest,0.00919,0.43733,0.9444
+Random Forest,0.01021,0.46518,0.9444
+Random Forest,0.01124,0.47911,0.9444
+Random Forest,0.01328,0.50975,0.9444
+Random Forest,0.01328,0.52925,0.9444
+Random Forest,0.0143,0.53203,0.9444
+Random Forest,0.01532,0.53482,0.9444
+Random Forest,0.01634,0.58217,0.9444
+Random Forest,0.01736,0.60446,0.9444
+Random Forest,0.01839,0.60446,0.9444
+Random Forest,0.01941,0.6156,0.9444
+Random Forest,0.02043,0.61838,0.9444
+Random Forest,0.02145,0.62117,0.9444
+Random Forest,0.02145,0.6351,0.9444
+Random Forest,0.02349,0.64624,0.9444
+Random Forest,0.02451,0.64903,0.9444
+Random Forest,0.02554,0.65181,0.9444
+Random Forest,0.02758,0.6546,0.9444
+Random Forest,0.0286,0.6546,0.9444
+Random Forest,0.03064,0.66017,0.9444
+Random Forest,0.03166,0.66295,0.9444
+Random Forest,0.03269,0.66852,0.9444
+Random Forest,0.03575,0.67131,0.9444
+Random Forest,0.03575,0.67967,0.9444
+Random Forest,0.03677,0.68802,0.9444
+Random Forest,0.03882,0.70474,0.9444
+Random Forest,0.03984,0.71866,0.9444
+Random Forest,0.04086,0.71866,0.9444
+Random Forest,0.04188,0.72702,0.9444
+Random Forest,0.0429,0.73259,0.9444
+Random Forest,0.04494,0.73816,0.9444
+Random Forest,0.04597,0.74373,0.9444
+Random Forest,0.04597,0.75209,0.9444
+Random Forest,0.04699,0.76045,0.9444
+Random Forest,0.04801,0.7688,0.9444
+Random Forest,0.04903,0.77437,0.9444
+Random Forest,0.05005,0.77437,0.9444
+Random Forest,0.05209,0.77994,0.9444
+Random Forest,0.0572,0.78273,0.9444
+Random Forest,0.05924,0.7883,0.9444
+Random Forest,0.06231,0.79109,0.9444
+Random Forest,0.06231,0.79387,0.9444
+Random Forest,0.06333,0.79666,0.9444
+Random Forest,0.06537,0.80223,0.9444
+Random Forest,0.06639,0.8078,0.9444
+Random Forest,0.06946,0.8078,0.9444
+Random Forest,0.07354,0.81058,0.9444
+Random Forest,0.07661,0.81616,0.9444
+Random Forest,0.08274,0.8273,0.9444
+Random Forest,0.08478,0.83008,0.9444
+Random Forest,0.08478,0.83287,0.9444
+Random Forest,0.08989,0.83565,0.9444
+Random Forest,0.09397,0.83844,0.9444
+Random Forest,0.10623,0.84123,0.9444
+Random Forest,0.10827,0.84958,0.9444
+Random Forest,0.11134,0.84958,0.9444
+Random Forest,0.11542,0.85237,0.9444
+Random Forest,0.12053,0.85515,0.9444
+Random Forest,0.12155,0.86072,0.9444
+Random Forest,0.12155,0.8663,0.9444
+Random Forest,0.13483,0.86908,0.9444
+Random Forest,0.14096,0.87187,0.9444
+Random Forest,0.143,0.87465,0.9444
+Random Forest,0.14607,0.87744,0.9444
+Random Forest,0.15117,0.87744,0.9444
+Random Forest,0.1573,0.88022,0.9444
+Random Forest,0.15832,0.88301,0.9444
+Random Forest,0.16241,0.89136,0.9444
+Random Forest,0.16241,0.89415,0.9444
+Random Forest,0.16547,0.89972,0.9444
+Random Forest,0.17365,0.90251,0.9444
+Random Forest,0.17978,0.90529,0.9444
+Random Forest,0.18284,0.90808,0.9444
+Random Forest,0.1951,0.90808,0.9444
+Random Forest,0.19612,0.91086,0.9444
+Random Forest,0.19714,0.91365,0.9444
+Random Forest,0.20225,0.91922,0.9444
+Random Forest,0.20225,0.92201,0.9444
+Random Forest,0.20429,0.92479,0.9444
+Random Forest,0.20633,0.92758,0.9444
+Random Forest,0.21042,0.93036,0.9444
+Random Forest,0.22676,0.93593,0.9444
+Random Forest,0.238,0.93593,0.9444
+Random Forest,0.25741,0.93872,0.9444
+Random Forest,0.25843,0.9415,0.9444
+Random Forest,0.26456,0.94429,0.9444
+Random Forest,0.26558,0.94708,0.9444
+Random Forest,0.26558,0.94986,0.9444
+Random Forest,0.27171,0.95265,0.9444
+Random Forest,0.28498,0.95543,0.9444
+Random Forest,0.28805,0.95822,0.9444
+Random Forest,0.29213,0.95822,0.9444
+Random Forest,0.2952,0.96379,0.9444
+Random Forest,0.34729,0.96657,0.9444
+Random Forest,0.38202,0.96936,0.9444
+Random Forest,0.45352,0.97493,0.9444
+Random Forest,0.45352,0.97772,0.9444
+Random Forest,0.48519,0.9805,0.9444
+Random Forest,0.49132,0.98329,0.9444
+Random Forest,0.57303,0.98607,0.9444
+Random Forest,0.61389,0.98607,0.9444
+Random Forest,0.61696,0.98886,0.9444
+Random Forest,0.62104,0.99164,0.9444
+Random Forest,0.72727,0.99443,0.9444
+Random Forest,0.83555,0.99721,0.9444
+Random Forest,0.83555,1.0,0.9444
+Random Forest,0.98468,1.0,0.9444
+Random Forest,0.98774,1.0,0.9444
+Random Forest,0.99285,1.0,0.9444
+Random Forest,1.0,1.0,0.9444
+Gradient Boosting,0.0,0.0,0.9554
+Gradient Boosting,0.0,0.00279,0.9554
+Gradient Boosting,0.00102,0.4624,0.9554
+Gradient Boosting,0.00102,0.50975,0.9554
+Gradient Boosting,0.00204,0.5376,0.9554
+Gradient Boosting,0.00409,0.5376,0.9554
+Gradient Boosting,0.00511,0.56546,0.9554
+Gradient Boosting,0.00613,0.56825,0.9554
+Gradient Boosting,0.00613,0.58774,0.9554
+Gradient Boosting,0.00715,0.59053,0.9554
+Gradient Boosting,0.00817,0.59053,0.9554
+Gradient Boosting,0.00919,0.59889,0.9554
+Gradient Boosting,0.00919,0.61838,0.9554
+Gradient Boosting,0.01124,0.62674,0.9554
+Gradient Boosting,0.01226,0.62953,0.9554
+Gradient Boosting,0.01328,0.62953,0.9554
+Gradient Boosting,0.0143,0.64624,0.9554
+Gradient Boosting,0.0143,0.65181,0.9554
+Gradient Boosting,0.01532,0.6546,0.9554
+Gradient Boosting,0.01634,0.6546,0.9554
+Gradient Boosting,0.01736,0.68245,0.9554
+Gradient Boosting,0.01941,0.69916,0.9554
+Gradient Boosting,0.01941,0.70195,0.9554
+Gradient Boosting,0.02043,0.71031,0.9554
+Gradient Boosting,0.02247,0.71031,0.9554
+Gradient Boosting,0.02451,0.71309,0.9554
+Gradient Boosting,0.02451,0.72702,0.9554
+Gradient Boosting,0.02656,0.73259,0.9554
+Gradient Boosting,0.02758,0.73816,0.9554
+Gradient Boosting,0.0286,0.73816,0.9554
+Gradient Boosting,0.02962,0.74095,0.9554
+Gradient Boosting,0.02962,0.74373,0.9554
+Gradient Boosting,0.03064,0.74652,0.9554
+Gradient Boosting,0.03166,0.74652,0.9554
+Gradient Boosting,0.03269,0.7688,0.9554
+Gradient Boosting,0.03371,0.77159,0.9554
+Gradient Boosting,0.03371,0.77437,0.9554
+Gradient Boosting,0.03473,0.77716,0.9554
+Gradient Boosting,0.04188,0.77716,0.9554
+Gradient Boosting,0.04392,0.78552,0.9554
+Gradient Boosting,0.04392,0.7883,0.9554
+Gradient Boosting,0.04597,0.79109,0.9554
+Gradient Boosting,0.04801,0.79666,0.9554
+Gradient Boosting,0.05312,0.79666,0.9554
+Gradient Boosting,0.05822,0.79944,0.9554
+Gradient Boosting,0.05822,0.8078,0.9554
+Gradient Boosting,0.05924,0.81337,0.9554
+Gradient Boosting,0.06231,0.81337,0.9554
+Gradient Boosting,0.06537,0.81616,0.9554
+Gradient Boosting,0.06639,0.81894,0.9554
+Gradient Boosting,0.06639,0.82173,0.9554
+Gradient Boosting,0.07048,0.83008,0.9554
+Gradient Boosting,0.07354,0.83008,0.9554
+Gradient Boosting,0.07661,0.83287,0.9554
+Gradient Boosting,0.07661,0.83565,0.9554
+Gradient Boosting,0.07865,0.8468,0.9554
+Gradient Boosting,0.07967,0.84958,0.9554
+Gradient Boosting,0.08172,0.84958,0.9554
+Gradient Boosting,0.0858,0.85237,0.9554
+Gradient Boosting,0.0858,0.85515,0.9554
+Gradient Boosting,0.08887,0.85794,0.9554
+Gradient Boosting,0.09193,0.85794,0.9554
+Gradient Boosting,0.10419,0.86072,0.9554
+Gradient Boosting,0.10725,0.8663,0.9554
+Gradient Boosting,0.10725,0.86908,0.9554
+Gradient Boosting,0.10827,0.87187,0.9554
+Gradient Boosting,0.11032,0.87187,0.9554
+Gradient Boosting,0.1144,0.87465,0.9554
+Gradient Boosting,0.1144,0.87744,0.9554
+Gradient Boosting,0.11849,0.88022,0.9554
+Gradient Boosting,0.12053,0.88301,0.9554
+Gradient Boosting,0.12155,0.88301,0.9554
+Gradient Boosting,0.12768,0.88579,0.9554
+Gradient Boosting,0.12768,0.88858,0.9554
+Gradient Boosting,0.13381,0.89136,0.9554
+Gradient Boosting,0.13687,0.89136,0.9554
+Gradient Boosting,0.13892,0.89415,0.9554
+Gradient Boosting,0.14198,0.89694,0.9554
+Gradient Boosting,0.14198,0.89972,0.9554
+Gradient Boosting,0.14607,0.90251,0.9554
+Gradient Boosting,0.14709,0.90251,0.9554
+Gradient Boosting,0.15526,0.90808,0.9554
+Gradient Boosting,0.15526,0.91086,0.9554
+Gradient Boosting,0.16139,0.91922,0.9554
+Gradient Boosting,0.1716,0.92201,0.9554
+Gradient Boosting,0.17569,0.92201,0.9554
+Gradient Boosting,0.17773,0.92758,0.9554
+Gradient Boosting,0.17773,0.93036,0.9554
+Gradient Boosting,0.19408,0.93315,0.9554
+Gradient Boosting,0.20429,0.93315,0.9554
+Gradient Boosting,0.20633,0.93872,0.9554
+Gradient Boosting,0.21144,0.9415,0.9554
+Gradient Boosting,0.21144,0.94429,0.9554
+Gradient Boosting,0.21246,0.94708,0.9554
+Gradient Boosting,0.22268,0.94708,0.9554
+Gradient Boosting,0.2237,0.94986,0.9554
+Gradient Boosting,0.2237,0.95265,0.9554
+Gradient Boosting,0.25434,0.95543,0.9554
+Gradient Boosting,0.26353,0.95822,0.9554
+Gradient Boosting,0.27068,0.95822,0.9554
+Gradient Boosting,0.27886,0.961,0.9554
+Gradient Boosting,0.27886,0.96379,0.9554
+Gradient Boosting,0.28294,0.96657,0.9554
+Gradient Boosting,0.28601,0.96657,0.9554
+Gradient Boosting,0.29826,0.96936,0.9554
+Gradient Boosting,0.38917,0.97214,0.9554
+Gradient Boosting,0.38917,0.97493,0.9554
+Gradient Boosting,0.41573,0.97772,0.9554
+Gradient Boosting,0.42594,0.97772,0.9554
+Gradient Boosting,0.44229,0.9805,0.9554
+Gradient Boosting,0.44229,0.98329,0.9554
+Gradient Boosting,0.51481,0.98607,0.9554
+Gradient Boosting,0.52094,0.98886,0.9554
+Gradient Boosting,0.55465,0.98886,0.9554
+Gradient Boosting,0.67109,0.99164,0.9554
+Gradient Boosting,0.67109,0.99443,0.9554
+Gradient Boosting,0.68846,0.99721,0.9554
+Gradient Boosting,0.79469,0.99721,0.9554
+Gradient Boosting,0.89683,0.99721,0.9554
+Gradient Boosting,1.0,1.0,0.9554
+XGBoost,0.0,0.0,0.954
+XGBoost,0.0,0.00279,0.954
+XGBoost,0.00102,0.43733,0.954
+XGBoost,0.00102,0.52646,0.954
+XGBoost,0.00204,0.54596,0.954
+XGBoost,0.00306,0.54596,0.954
+XGBoost,0.00409,0.57939,0.954
+XGBoost,0.00409,0.58496,0.954
+XGBoost,0.00511,0.60167,0.954
+XGBoost,0.00817,0.60167,0.954
+XGBoost,0.00919,0.60446,0.954
+XGBoost,0.00919,0.60724,0.954
+XGBoost,0.01021,0.63231,0.954
+XGBoost,0.01328,0.63231,0.954
+XGBoost,0.01532,0.64345,0.954
+XGBoost,0.01634,0.6546,0.954
+XGBoost,0.01634,0.67131,0.954
+XGBoost,0.01736,0.67409,0.954
+XGBoost,0.02145,0.67409,0.954
+XGBoost,0.02247,0.67688,0.954
+XGBoost,0.02247,0.68245,0.954
+XGBoost,0.02349,0.68524,0.954
+XGBoost,0.02451,0.68524,0.954
+XGBoost,0.02554,0.70474,0.954
+XGBoost,0.02554,0.71031,0.954
+XGBoost,0.02656,0.71588,0.954
+XGBoost,0.02758,0.71588,0.954
+XGBoost,0.0286,0.72145,0.954
+XGBoost,0.02962,0.72423,0.954
+XGBoost,0.02962,0.73259,0.954
+XGBoost,0.03064,0.74373,0.954
+XGBoost,0.03166,0.74373,0.954
+XGBoost,0.03269,0.74652,0.954
+XGBoost,0.03269,0.75487,0.954
+XGBoost,0.03371,0.75766,0.954
+XGBoost,0.03473,0.75766,0.954
+XGBoost,0.03779,0.76323,0.954
+XGBoost,0.03779,0.77159,0.954
+XGBoost,0.03882,0.77716,0.954
+XGBoost,0.04188,0.77716,0.954
+XGBoost,0.04392,0.77994,0.954
+XGBoost,0.04494,0.78273,0.954
+XGBoost,0.04494,0.78552,0.954
+XGBoost,0.05005,0.7883,0.954
+XGBoost,0.05312,0.7883,0.954
+XGBoost,0.05414,0.79109,0.954
+XGBoost,0.05414,0.79387,0.954
+XGBoost,0.05516,0.80223,0.954
+XGBoost,0.05618,0.80223,0.954
+XGBoost,0.05822,0.81058,0.954
+XGBoost,0.05822,0.81337,0.954
+XGBoost,0.06742,0.81616,0.954
+XGBoost,0.06946,0.81616,0.954
+XGBoost,0.07763,0.82173,0.954
+XGBoost,0.07865,0.82451,0.954
+XGBoost,0.07865,0.8273,0.954
+XGBoost,0.07967,0.83008,0.954
+XGBoost,0.08274,0.83008,0.954
+XGBoost,0.08478,0.83565,0.954
+XGBoost,0.08478,0.84123,0.954
+XGBoost,0.0858,0.84401,0.954
+XGBoost,0.08784,0.84401,0.954
+XGBoost,0.08887,0.8468,0.954
+XGBoost,0.08887,0.84958,0.954
+XGBoost,0.08989,0.85237,0.954
+XGBoost,0.09499,0.85237,0.954
+XGBoost,0.09704,0.85515,0.954
+XGBoost,0.09908,0.85794,0.954
+XGBoost,0.09908,0.86072,0.954
+XGBoost,0.1001,0.86351,0.954
+XGBoost,0.10623,0.86351,0.954
+XGBoost,0.10725,0.87744,0.954
+XGBoost,0.10725,0.88301,0.954
+XGBoost,0.11032,0.88858,0.954
+XGBoost,0.11134,0.88858,0.954
+XGBoost,0.1236,0.89415,0.954
+XGBoost,0.1236,0.89694,0.954
+XGBoost,0.12666,0.89972,0.954
+XGBoost,0.1287,0.89972,0.954
+XGBoost,0.14811,0.90251,0.954
+XGBoost,0.16139,0.90529,0.954
+XGBoost,0.16139,0.90808,0.954
+XGBoost,0.16241,0.91086,0.954
+XGBoost,0.16445,0.91086,0.954
+XGBoost,0.16547,0.91365,0.954
+XGBoost,0.16547,0.91643,0.954
+XGBoost,0.16854,0.91922,0.954
+XGBoost,0.17263,0.91922,0.954
+XGBoost,0.19816,0.92201,0.954
+XGBoost,0.19816,0.92479,0.954
+XGBoost,0.2094,0.93036,0.954
+XGBoost,0.2288,0.93036,0.954
+XGBoost,0.23085,0.93315,0.954
+XGBoost,0.23187,0.93593,0.954
+XGBoost,0.23187,0.93872,0.954
+XGBoost,0.23289,0.9415,0.954
+XGBoost,0.23493,0.9415,0.954
+XGBoost,0.24413,0.94708,0.954
+XGBoost,0.24413,0.94986,0.954
+XGBoost,0.24719,0.95265,0.954
+XGBoost,0.2809,0.95265,0.954
+XGBoost,0.28498,0.95543,0.954
+XGBoost,0.28498,0.95822,0.954
+XGBoost,0.28601,0.961,0.954
+XGBoost,0.29111,0.961,0.954
+XGBoost,0.29826,0.96657,0.954
+XGBoost,0.37283,0.96936,0.954
+XGBoost,0.37283,0.97493,0.954
+XGBoost,0.40245,0.97772,0.954
+XGBoost,0.42492,0.97772,0.954
+XGBoost,0.42901,0.9805,0.954
+XGBoost,0.42901,0.98329,0.954
+XGBoost,0.50255,0.98607,0.954
+XGBoost,0.53524,0.98607,0.954
+XGBoost,0.5475,0.98886,0.954
+XGBoost,0.5475,0.99164,0.954
+XGBoost,0.59653,0.99443,0.954
+XGBoost,0.72829,0.99443,0.954
+XGBoost,0.90398,0.99721,0.954
+XGBoost,1.0,1.0,0.954

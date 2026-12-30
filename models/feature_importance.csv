@@ -1,0 +1,28 @@
+Feature,Mean_Abs_SHAP,SHAP_Share_Pct,Mean_Signed_SHAP_Churned,Mean_Signed_SHAP_Retained,Rank
+Customer Service Calls,1.31609,0.24076,1.83556,-0.83752,1
+Contract Type,0.92865,0.16988,0.3872,-0.57221,2
+Extra International Charges,0.60747,0.11113,0.11655,-0.29397,3
+Number of Customers in Group,0.39562,0.07237,0.09843,-0.20876,4
+Monthly Charge,0.33508,0.0613,0.08626,-0.12105,5
+Payment Method,0.2931,0.05362,0.06477,-0.09913,6
+Account Length (in months),0.22332,0.04085,0.0815,-0.15505,7
+Intl Calls,0.19933,0.03646,0.07906,0.01601,8
+Avg Monthly GB Download,0.18545,0.03393,0.04715,-0.09958,9
+Local Calls,0.15836,0.02897,0.04779,-0.08273,10
+Region,0.15775,0.02886,-0.00332,-0.0161,11
+Age,0.14853,0.02717,0.05138,-0.0358,12
+Intl Mins,0.10098,0.01847,0.06793,0.06161,13
+Total Charges,0.08899,0.01628,0.013,-0.04788,14
+Intl Plan,0.07667,0.01403,0.01171,-0.01399,15
+Local Mins,0.06784,0.01241,0.00156,-0.04973,16
+Charge_Per_GB,0.05117,0.00936,0.00207,-0.01824,17
+Avg_Local_Call_Duration,0.03905,0.00714,0.00076,-0.00819,18
+Unlimited Data Plan,0.03678,0.00673,0.00416,-0.01204,19
+Gender,0.02234,0.00409,0.00019,-0.00133,20
+Extra_Charges_Total,0.0206,0.00377,0.00515,-0.00919,21
+Extra Data Charges,0.0104,0.0019,0.00059,-0.00177,22
+Device Protection & Online Backup,0.00279,0.00051,-0.00104,-0.00122,23
+Intl Active,0.0,0.0,0.0,0.0,24
+Group,0.0,0.0,0.0,0.0,25
+Under 30,0.0,0.0,0.0,0.0,26
+Senior,0.0,0.0,0.0,0.0,27

@@ -1,0 +1,21 @@
+Series,Mean_Predicted_Prob,Fraction_Positives
+Uncalibrated,0.0317,0.0217
+Uncalibrated,0.1475,0.1349
+Uncalibrated,0.2463,0.2581
+Uncalibrated,0.3425,0.2979
+Uncalibrated,0.4434,0.3333
+Uncalibrated,0.5527,0.4
+Uncalibrated,0.6511,0.6471
+Uncalibrated,0.7482,0.7778
+Uncalibrated,0.8464,0.84
+Uncalibrated,0.9706,0.9943
+Platt Calibrated,0.0295,0.0216
+Platt Calibrated,0.1445,0.15
+Platt Calibrated,0.2439,0.2429
+Platt Calibrated,0.3343,0.2927
+Platt Calibrated,0.4446,0.3214
+Platt Calibrated,0.5515,0.5
+Platt Calibrated,0.6521,0.5714
+Platt Calibrated,0.7503,0.6977
+Platt Calibrated,0.8571,0.8571
+Platt Calibrated,0.9718,0.9891

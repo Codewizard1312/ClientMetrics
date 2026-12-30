@@ -1,0 +1,9 @@
+Threshold_Label,Actual,Predicted,Outcome,Count
+Default (0.50),Retained (0),Retained (0),True Negative,930
+Default (0.50),Retained (0),Churned (1),False Positive,49
+Default (0.50),Churned (1),Retained (0),False Negative,73
+Default (0.50),Churned (1),Churned (1),True Positive,286
+Optimal F1 (0.58),Retained (0),Retained (0),True Negative,944
+Optimal F1 (0.58),Retained (0),Churned (1),False Positive,35
+Optimal F1 (0.58),Churned (1),Retained (0),False Negative,80
+Optimal F1 (0.58),Churned (1),Churned (1),True Positive,279

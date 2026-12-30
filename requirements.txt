@@ -1,0 +1,11 @@
+pandas>=2.2.0
+numpy>=2.0.0
+scipy>=1.13.0
+scikit-learn>=1.5.0
+xgboost>=2.1.0
+matplotlib>=3.9.0
+openpyxl>=3.1.0
+Pillow>=10.0.0
+joblib>=1.4.0
+tableauhyperapi>=0.0.20000
+pytest>=8.0.0
