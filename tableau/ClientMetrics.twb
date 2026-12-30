@@ -3,6 +3,7 @@
   <document-format-change-manifest>
     <AccessibleZoneTabOrder /><AnimationOnByDefault /><MarkAnimation />
     <ObjectModelEncapsulateLegacy /><ObjectModelExtractV2 /><SetMembershipControl />
+    <SheetIdentifierTracking /><WindowsPersistSimpleIdentifiers /><ZoneFriendlyName />
   </document-format-change-manifest>
   <preferences><preference name='ui.encoding.shelf.height' value='24' /><preference name='ui.shelf.height' value='26' /></preferences>
   <datasources>
@@ -531,6 +532,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{F5184A6F-8343-5771-BA21-1B227C409606}' />
     </worksheet>
     <worksheet name='KPI Churned Customers'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>CHURNED CUSTOMERS</run></formatted-text></title></layout-options>
@@ -558,6 +560,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{86D5BC65-D87E-5A25-9A41-3A0ECC157436}' />
     </worksheet>
     <worksheet name='KPI Churn Rate'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>CHURN RATE</run></formatted-text></title></layout-options>
@@ -585,6 +588,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{0873A144-DDB9-5550-9B9B-DA5A9DA76B18}' />
     </worksheet>
     <worksheet name='KPI Retention Rate'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>RETENTION RATE</run></formatted-text></title></layout-options>
@@ -612,6 +616,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{B839C81D-6360-51A0-AA22-93CCC6269BCA}' />
     </worksheet>
     <worksheet name='KPI Active MRR'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>ACTIVE MRR</run></formatted-text></title></layout-options>
@@ -639,6 +644,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{55145EB4-F377-5725-85C2-F584BA5AB3A2}' />
     </worksheet>
     <worksheet name='KPI Annual Loss'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>EST. ANNUAL REV LOSS</run></formatted-text></title></layout-options>
@@ -666,6 +672,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{6D6975E7-4195-56CF-85EB-C4BD9A7B23E7}' />
     </worksheet>
     <worksheet name='KPI High Risk Count'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>ACTIVE HIGH-RISK</run></formatted-text></title></layout-options>
@@ -693,6 +700,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{C88597C5-22C6-506E-ABA9-80706C0E0684}' />
     </worksheet>
     <worksheet name='KPI Rev at Risk'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>EXPECTED REV AT RISK</run></formatted-text></title></layout-options>
@@ -720,6 +728,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{167364EE-4A5A-55EA-8730-0CD2A6D2D88F}' />
     </worksheet>
     <worksheet name='KPI Avg CLV'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>AVG ESTIMATED CLV</run></formatted-text></title></layout-options>
@@ -747,6 +756,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{71557D4C-66BB-5E8E-B95F-38B5BE4DCC0E}' />
     </worksheet>
     <worksheet name='KPI Sim Benefit'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>NET RETENTION BENEFIT</run></formatted-text></title></layout-options>
@@ -774,6 +784,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{171A9716-A38A-513E-AC9E-813C4E1680B3}' />
     </worksheet>
     <worksheet name='KPI Sim ROI'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>CAMPAIGN ROI %</run></formatted-text></title></layout-options>
@@ -801,6 +812,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{E299936D-F6D4-5E0D-A0CE-F68879688452}' />
     </worksheet>
     <worksheet name='KPI Sim Breakeven'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>BREAK-EVEN SAVE RATE</run></formatted-text></title></layout-options>
@@ -828,6 +840,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{3862A861-C8ED-525F-90A4-111EAF5852E2}' />
     </worksheet>
     <worksheet name='KPI Sim Retained'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>EXPECTED RETAINED</run></formatted-text></title></layout-options>
@@ -855,6 +868,7 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{AD7FF520-3A98-501D-B7F5-344AF70AB637}' />
     </worksheet>
     <worksheet name='KPI Sim Cost'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#94a3b8' fontsize='8'>CAMPAIGN COST</run></formatted-text></title></layout-options>
@@ -882,11 +896,21 @@
         </pane></panes>
         <rows /><cols />
       </table>
+      <simple-id uuid='{8630A387-19BD-5FE3-A5AD-C5F4EC22F750}' />
     </worksheet>
     <worksheet name='Exec Churn Split'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn vs Retained Customers</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column datatype='string' name='[Churn Label]' role='dimension' type='nominal' />
+            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Churn Label]' derivation='None' name='[none:Churn Label:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -898,19 +922,29 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Pie' />
           <encodings>
-              <color column='[ds_customers].[Churn Label]' />
-              <size column='[ds_customers].[Calc_Total_Customers]' />
-              <text column='[ds_customers].[Calc_Total_Customers]' />
+              <color column='[ds_customers].[none:Churn Label:nk]' />
+              <size column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
+              <text column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Total_Customers]</rows><cols></cols>
+        <rows>[ds_customers].[usr:Calc_Total_Customers:qk]</rows><cols></cols>
       </table>
+      <simple-id uuid='{6B15C775-F571-5C87-9E5C-5B3F880D8976}' />
     </worksheet>
     <worksheet name='Exec Churn by Segment'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Rate by Customer Segment</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -922,18 +956,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Calc_Churn_Rate]' />
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <color column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Customer_Segment]</rows><cols>[ds_customers].[Calc_Churn_Rate]</cols>
+        <rows>[ds_customers].[none:Customer_Segment:nk]</rows><cols>[ds_customers].[usr:Calc_Churn_Rate:qk]</cols>
       </table>
+      <simple-id uuid='{7C9B350E-40C7-5306-82B8-EE8635254B6B}' />
     </worksheet>
     <worksheet name='Exec Top Reasons'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Top Churn Reasons (Post-Churn)</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='string' name='[Churn Reason]' role='dimension' type='nominal' />
+            <column-instance column='[Calc_Churned_Customers]' derivation='User' name='[usr:Calc_Churned_Customers:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Churn Reason]' derivation='None' name='[none:Churn Reason:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -945,17 +989,27 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <text column='[ds_customers].[Calc_Churned_Customers]' />
+              <text column='[ds_customers].[usr:Calc_Churned_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-color' value='#f59e0b' /><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Churn Reason]</rows><cols>[ds_customers].[Calc_Churned_Customers]</cols>
+        <rows>[ds_customers].[none:Churn Reason:nk]</rows><cols>[ds_customers].[usr:Calc_Churned_Customers:qk]</cols>
       </table>
+      <simple-id uuid='{E953EED6-E3BF-5FBA-B5CB-7D71D90660E5}' />
     </worksheet>
     <worksheet name='Exec Contract Churn'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Rate by Contract Type</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -967,18 +1021,32 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Contract Type]' />
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <color column='[ds_customers].[none:Contract Type:nk]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Contract Type]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[none:Contract Type:nk]</cols>
       </table>
+      <simple-id uuid='{659510C3-754B-5E3D-8302-D24BC079FB91}' />
     </worksheet>
     <worksheet name='Exec Geo Overview'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Geographic Churn by State</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Longitude]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Latitude]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column-instance column='[Longitude]' derivation='None' name='[none:Longitude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Latitude]' derivation='None' name='[none:Latitude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -990,18 +1058,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Circle' />
           <encodings>
-              <color column='[ds_customers].[Calc_Churn_Rate]' />
-              <size column='[ds_customers].[Calc_Total_Customers]' />
+              <color column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
+              <size column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='false' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Latitude]</rows><cols>[ds_customers].[Longitude]</cols>
+        <rows>[ds_customers].[none:Latitude:qk]</rows><cols>[ds_customers].[none:Longitude:qk]</cols>
       </table>
+      <simple-id uuid='{FDD69724-FB46-5191-8648-15F8DA9200C9}' />
     </worksheet>
     <worksheet name='Exec Rev Exposure'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Annualized Loss by Contract Type</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Annual_Rev_Loss]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 1 THEN [Monthly Charge] ELSE 0 END) * 12' /></column>
+            <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Annual_Rev_Loss]' derivation='User' name='[usr:Calc_Annual_Rev_Loss:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1013,17 +1091,27 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <text column='[ds_customers].[Calc_Annual_Rev_Loss]' />
+              <text column='[ds_customers].[usr:Calc_Annual_Rev_Loss:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-color' value='#ef4444' /><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Annual_Rev_Loss]</rows><cols>[ds_customers].[Contract Type]</cols>
+        <rows>[ds_customers].[usr:Calc_Annual_Rev_Loss:qk]</rows><cols>[ds_customers].[none:Contract Type:nk]</cols>
       </table>
+      <simple-id uuid='{A8399A22-F020-5DB4-B72A-EA24D4467E49}' />
     </worksheet>
     <worksheet name='Churn Category Treemap'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Category Share (Post-Churn)</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Churn Category]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column-instance column='[Churn Category]' derivation='None' name='[none:Churn Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churned_Customers]' derivation='User' name='[usr:Calc_Churned_Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1035,19 +1123,31 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Square' />
           <encodings>
-              <color column='[ds_customers].[Churn Category]' />
-              <size column='[ds_customers].[Calc_Churned_Customers]' />
-              <text column='[ds_customers].[Churn Category]' />
+              <color column='[ds_customers].[none:Churn Category:nk]' />
+              <size column='[ds_customers].[usr:Calc_Churned_Customers:qk]' />
+              <text column='[ds_customers].[none:Churn Category:nk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
         <rows></rows><cols></cols>
       </table>
+      <simple-id uuid='{572DF403-6470-5B18-9B44-05EAF0D70B8C}' />
     </worksheet>
     <worksheet name='Churn Pareto'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Reason Pareto &amp; Count</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Churn Reason]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column datatype='string' name='[Churn Category]' role='dimension' type='nominal' />
+            <column-instance column='[Churn Reason]' derivation='None' name='[none:Churn Reason:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churned_Customers]' derivation='User' name='[usr:Calc_Churned_Customers:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Churn Category]' derivation='None' name='[none:Churn Category:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1059,18 +1159,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Churn Category]' />
-              <text column='[ds_customers].[Calc_Churned_Customers]' />
+              <color column='[ds_customers].[none:Churn Category:nk]' />
+              <text column='[ds_customers].[usr:Calc_Churned_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churned_Customers]</rows><cols>[ds_customers].[Churn Reason]</cols>
+        <rows>[ds_customers].[usr:Calc_Churned_Customers:qk]</rows><cols>[ds_customers].[none:Churn Reason:nk]</cols>
       </table>
+      <simple-id uuid='{958F5738-956B-5CF7-A17B-A18A9880EFF1}' />
     </worksheet>
     <worksheet name='Churn by Contract Matrix'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Category by Contract Type</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Churn Category]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Churned_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 1 THEN [Customer ID] END)' /></column>
+            <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Churn Category]' derivation='None' name='[none:Churn Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churned_Customers]' derivation='User' name='[usr:Calc_Churned_Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1082,18 +1194,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Square' />
           <encodings>
-              <color column='[ds_customers].[Calc_Churned_Customers]' />
-              <text column='[ds_customers].[Calc_Churned_Customers]' />
+              <color column='[ds_customers].[usr:Calc_Churned_Customers:qk]' />
+              <text column='[ds_customers].[usr:Calc_Churned_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Churn Category]</rows><cols>[ds_customers].[Contract Type]</cols>
+        <rows>[ds_customers].[none:Churn Category:nk]</rows><cols>[ds_customers].[none:Contract Type:nk]</cols>
       </table>
+      <simple-id uuid='{F8B1F743-AB3E-5C1A-9D99-C47F86325DA3}' />
     </worksheet>
     <worksheet name='Complaint Heatmap'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Service Calls vs Churn Rate</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='integer' name='[Customer Service Calls]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column-instance column='[Customer Service Calls]' derivation='None' name='[none:Customer Service Calls:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1105,18 +1229,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Square' />
           <encodings>
-              <color column='[ds_customers].[Calc_Churn_Rate]' />
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <color column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Contract Type]</rows><cols>[ds_customers].[Customer Service Calls]</cols>
+        <rows>[ds_customers].[none:Contract Type:nk]</rows><cols>[ds_customers].[none:Customer Service Calls:qk]</cols>
       </table>
+      <simple-id uuid='{CDAD2137-89EF-5855-B584-7CFA7418B3FC}' />
     </worksheet>
     <worksheet name='Demo Age Group Churn'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Rate by Age Group</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Age_Group]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column-instance column='[Age_Group]' derivation='None' name='[none:Age_Group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1128,18 +1264,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Calc_Churn_Rate]' />
-              <text column='[ds_customers].[Calc_Total_Customers]' />
+              <color column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
+              <text column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Age_Group]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[none:Age_Group:nk]</cols>
       </table>
+      <simple-id uuid='{139F817F-D11A-53ED-8CC7-88FFD8E374D9}' />
     </worksheet>
     <worksheet name='Demo Gender Churn'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Rate by Gender</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1151,18 +1297,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Gender]' />
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <color column='[ds_customers].[none:Gender:nk]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Gender]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[none:Gender:nk]</cols>
       </table>
+      <simple-id uuid='{F512D147-88D9-5724-B51C-04603BABC07E}' />
     </worksheet>
     <worksheet name='Demo Senior Analysis'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Senior vs Non-Senior Churn</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Senior]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column-instance column='[Senior]' derivation='None' name='[none:Senior:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1174,18 +1332,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Senior]' />
-              <text column='[ds_customers].[Calc_Total_Customers]' />
+              <color column='[ds_customers].[none:Senior:nk]' />
+              <text column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Senior]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[none:Senior:nk]</cols>
       </table>
+      <simple-id uuid='{547DF285-8C99-54D7-B2BD-4B18111482BE}' />
     </worksheet>
     <worksheet name='Demo Age vs Charge'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Age vs Monthly Charges by Churn</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='integer' name='[Age]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Monthly Charge]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Churn Label]' role='dimension' type='nominal' />
+            <column-instance column='[Age]' derivation='None' name='[none:Age:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Monthly Charge]' derivation='Sum' name='[sum:Monthly Charge:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Churn Label]' derivation='None' name='[none:Churn Label:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1197,17 +1367,27 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Circle' />
           <encodings>
-              <color column='[ds_customers].[Churn Label]' />
+              <color column='[ds_customers].[none:Churn Label:nk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='false' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Monthly Charge]</rows><cols>[ds_customers].[Age]</cols>
+        <rows>[ds_customers].[sum:Monthly Charge:qk]</rows><cols>[ds_customers].[none:Age:qk]</cols>
       </table>
+      <simple-id uuid='{7333A2A8-59FC-52E8-83F9-DD06D0A3FA26}' />
     </worksheet>
     <worksheet name='Demo Tenure Dist'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Rate by Tenure Band</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Calc_Tenure_Band_Sort]' role='dimension' type='nominal'><calculation class='tableau' formula='IF [Account Length (in months)] &lt;= 6 THEN &apos;01: 0-6 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 12 THEN &apos;02: 7-12 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 24 THEN &apos;03: 13-24 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 36 THEN &apos;04: 25-36 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 48 THEN &apos;05: 37-48 Mo&apos; ELSE &apos;06: 49+ Mo&apos; END' /></column>
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column-instance column='[Calc_Tenure_Band_Sort]' derivation='User' name='[usr:Calc_Tenure_Band_Sort:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1219,18 +1399,32 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Calc_Churn_Rate]' />
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <color column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Calc_Tenure_Band_Sort]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[usr:Calc_Tenure_Band_Sort:nk]</cols>
       </table>
+      <simple-id uuid='{01355A63-0909-577D-964B-17F0703A427F}' />
     </worksheet>
     <worksheet name='Geo US Map'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>US State Churn Rate (50 States + DC)</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Longitude]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Latitude]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column-instance column='[Longitude]' derivation='None' name='[none:Longitude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Latitude]' derivation='None' name='[none:Latitude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1242,18 +1436,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Circle' />
           <encodings>
-              <color column='[ds_customers].[Calc_Churn_Rate]' />
-              <size column='[ds_customers].[Calc_Total_Customers]' />
+              <color column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
+              <size column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='false' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Latitude]</rows><cols>[ds_customers].[Longitude]</cols>
+        <rows>[ds_customers].[none:Latitude:qk]</rows><cols>[ds_customers].[none:Longitude:qk]</cols>
       </table>
+      <simple-id uuid='{EBCEF097-C623-5618-818A-CE039D328963}' />
     </worksheet>
     <worksheet name='Geo Region Summary'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Regional Revenue at Risk (Annual)</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Rev_at_Risk_Annual]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Rev_at_Risk_Monthly] * 12' /></column>
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Rev_at_Risk_Annual]' derivation='User' name='[usr:Calc_Rev_at_Risk_Annual:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1265,18 +1469,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Region]' />
-              <text column='[ds_customers].[Calc_Rev_at_Risk_Annual]' />
+              <color column='[ds_customers].[none:Region:nk]' />
+              <text column='[ds_customers].[usr:Calc_Rev_at_Risk_Annual:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Rev_at_Risk_Annual]</rows><cols>[ds_customers].[Region]</cols>
+        <rows>[ds_customers].[usr:Calc_Rev_at_Risk_Annual:qk]</rows><cols>[ds_customers].[none:Region:nk]</cols>
       </table>
+      <simple-id uuid='{FA5B401A-9D24-5CDE-B558-57A5F14B640A}' />
     </worksheet>
     <worksheet name='Geo Top States'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>States Ranked by Churn Rate</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='string' name='[State_Name]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[State_Name]' derivation='None' name='[none:State_Name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1288,18 +1504,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Region]' />
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <color column='[ds_customers].[none:Region:nk]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[State_Name]</rows><cols>[ds_customers].[Calc_Churn_Rate]</cols>
+        <rows>[ds_customers].[none:State_Name:nk]</rows><cols>[ds_customers].[usr:Calc_Churn_Rate:qk]</cols>
       </table>
+      <simple-id uuid='{966C2D04-D285-5DDF-8CFE-97F7216E8307}' />
     </worksheet>
     <worksheet name='Cont Payment Method'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Rate by Payment Method</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Payment Method]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
+            <column-instance column='[Payment Method]' derivation='None' name='[none:Payment Method:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1311,18 +1539,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Contract Type]' />
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <color column='[ds_customers].[none:Contract Type:nk]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Payment Method]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[none:Payment Method:nk]</cols>
       </table>
+      <simple-id uuid='{F5F3E12B-DBD1-5BCD-9A70-5EC0B14A4895}' />
     </worksheet>
     <worksheet name='Cont Unlimited Data'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Unlimited Data Plan vs Churn</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Unlimited Data Plan]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column-instance column='[Unlimited Data Plan]' derivation='None' name='[none:Unlimited Data Plan:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1334,18 +1572,32 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Unlimited Data Plan]' />
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <color column='[ds_customers].[none:Unlimited Data Plan:nk]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Unlimited Data Plan]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[none:Unlimited Data Plan:nk]</cols>
       </table>
+      <simple-id uuid='{E1889922-51B0-57BB-A6CD-EB0C2E78A528}' />
     </worksheet>
     <worksheet name='Cont Intl Plan Gap'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Intl Plan vs Intl Active (Upsell Gap)</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Intl Plan]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Intl Active]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column-instance column='[Intl Plan]' derivation='None' name='[none:Intl Plan:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Intl Active]' derivation='None' name='[none:Intl Active:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1357,18 +1609,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Square' />
           <encodings>
-              <color column='[ds_customers].[Calc_Churn_Rate]' />
-              <text column='[ds_customers].[Calc_Total_Customers]' />
+              <color column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
+              <text column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Intl Active]</rows><cols>[ds_customers].[Intl Plan]</cols>
+        <rows>[ds_customers].[none:Intl Active:nk]</rows><cols>[ds_customers].[none:Intl Plan:nk]</cols>
       </table>
+      <simple-id uuid='{25A76B86-F756-5700-83DE-05B1DF2D3824}' />
     </worksheet>
     <worksheet name='Cont Group Loyalty'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Multi-Line Group Size vs Churn</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='integer' name='[Number of Customers in Group]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column-instance column='[Number of Customers in Group]' derivation='None' name='[none:Number of Customers in Group:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1380,17 +1642,29 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-color' value='#10b981' /><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Number of Customers in Group]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[none:Number of Customers in Group:qk]</cols>
       </table>
+      <simple-id uuid='{76A300F5-CE19-5AC2-9BC8-FEFAD4346B3A}' />
     </worksheet>
     <worksheet name='Cont Tenure Heatmap'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Contract x Tenure Churn Heatmap</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Calc_Tenure_Band_Sort]' role='dimension' type='nominal'><calculation class='tableau' formula='IF [Account Length (in months)] &lt;= 6 THEN &apos;01: 0-6 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 12 THEN &apos;02: 7-12 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 24 THEN &apos;03: 13-24 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 36 THEN &apos;04: 25-36 Mo&apos; ELSEIF [Account Length (in months)] &lt;= 48 THEN &apos;05: 37-48 Mo&apos; ELSE &apos;06: 49+ Mo&apos; END' /></column>
+            <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column-instance column='[Calc_Tenure_Band_Sort]' derivation='User' name='[usr:Calc_Tenure_Band_Sort:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1402,18 +1676,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Square' />
           <encodings>
-              <color column='[ds_customers].[Calc_Churn_Rate]' />
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <color column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Contract Type]</rows><cols>[ds_customers].[Calc_Tenure_Band_Sort]</cols>
+        <rows>[ds_customers].[none:Contract Type:nk]</rows><cols>[ds_customers].[usr:Calc_Tenure_Band_Sort:nk]</cols>
       </table>
+      <simple-id uuid='{4F51F507-6B72-56C3-81FB-E3FA04FEBA4A}' />
     </worksheet>
     <worksheet name='Rev Loss by Contract'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Annualized Churn Loss by Contract</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Contract Type]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Annual_Rev_Loss]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 1 THEN [Monthly Charge] ELSE 0 END) * 12' /></column>
+            <column-instance column='[Contract Type]' derivation='None' name='[none:Contract Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Annual_Rev_Loss]' derivation='User' name='[usr:Calc_Annual_Rev_Loss:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1425,17 +1709,27 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <text column='[ds_customers].[Calc_Annual_Rev_Loss]' />
+              <text column='[ds_customers].[usr:Calc_Annual_Rev_Loss:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-color' value='#ef4444' /><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Annual_Rev_Loss]</rows><cols>[ds_customers].[Contract Type]</cols>
+        <rows>[ds_customers].[usr:Calc_Annual_Rev_Loss:qk]</rows><cols>[ds_customers].[none:Contract Type:nk]</cols>
       </table>
+      <simple-id uuid='{AD522B83-C2BF-5DC9-B7D5-1593EEE9EE4F}' />
     </worksheet>
     <worksheet name='Rev Loss by Region'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Annualized Churn Loss by Region</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Region]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Annual_Rev_Loss]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM(IF [Churn_Flag] = 1 THEN [Monthly Charge] ELSE 0 END) * 12' /></column>
+            <column-instance column='[Region]' derivation='None' name='[none:Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Annual_Rev_Loss]' derivation='User' name='[usr:Calc_Annual_Rev_Loss:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1447,18 +1741,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Region]' />
-              <text column='[ds_customers].[Calc_Annual_Rev_Loss]' />
+              <color column='[ds_customers].[none:Region:nk]' />
+              <text column='[ds_customers].[usr:Calc_Annual_Rev_Loss:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Annual_Rev_Loss]</rows><cols>[ds_customers].[Region]</cols>
+        <rows>[ds_customers].[usr:Calc_Annual_Rev_Loss:qk]</rows><cols>[ds_customers].[none:Region:nk]</cols>
       </table>
+      <simple-id uuid='{4E4C0BD7-B60D-53FD-B8F8-F2AEA41431E1}' />
     </worksheet>
     <worksheet name='Rev Value x Risk'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Active Value vs Risk Exposure</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Risk_Segment]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Value_Segment]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Rev_at_Risk_Annual]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Rev_at_Risk_Monthly] * 12' /></column>
+            <column-instance column='[Risk_Segment]' derivation='None' name='[none:Risk_Segment:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Value_Segment]' derivation='None' name='[none:Value_Segment:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Rev_at_Risk_Annual]' derivation='User' name='[usr:Calc_Rev_at_Risk_Annual:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1470,18 +1776,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Square' />
           <encodings>
-              <color column='[ds_customers].[Calc_Rev_at_Risk_Annual]' />
-              <text column='[ds_customers].[Calc_Rev_at_Risk_Annual]' />
+              <color column='[ds_customers].[usr:Calc_Rev_at_Risk_Annual:qk]' />
+              <text column='[ds_customers].[usr:Calc_Rev_at_Risk_Annual:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Value_Segment]</rows><cols>[ds_customers].[Risk_Segment]</cols>
+        <rows>[ds_customers].[none:Value_Segment:nk]</rows><cols>[ds_customers].[none:Risk_Segment:nk]</cols>
       </table>
+      <simple-id uuid='{F0248FCB-8062-581A-ABBC-17E6B8A5AACD}' />
     </worksheet>
     <worksheet name='Rev CLV by Segment'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Avg CLV by Customer Segment</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_CLV_Avg]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG([Monthly Charge] * [Parameters].[P_Gross_Margin] * 24)' /></column>
+            <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column-instance column='[Calc_CLV_Avg]' derivation='User' name='[usr:Calc_CLV_Avg:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1493,17 +1809,27 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <text column='[ds_customers].[Calc_CLV_Avg]' />
+              <text column='[ds_customers].[usr:Calc_CLV_Avg:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-color' value='#10b981' /><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Customer_Segment]</rows><cols>[ds_customers].[Calc_CLV_Avg]</cols>
+        <rows>[ds_customers].[none:Customer_Segment:nk]</rows><cols>[ds_customers].[usr:Calc_CLV_Avg:qk]</cols>
       </table>
+      <simple-id uuid='{C8529104-110C-545D-820D-5F56EDD1ACED}' />
     </worksheet>
     <worksheet name='Svc Call Cliff'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Rate by Service Calls</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='integer' name='[Customer Service Calls]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column-instance column='[Customer Service Calls]' derivation='None' name='[none:Customer Service Calls:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1515,18 +1841,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Calc_Churn_Rate]' />
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <color column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Customer Service Calls]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[none:Customer Service Calls:qk]</cols>
       </table>
+      <simple-id uuid='{9F3B8DD0-E667-5897-A544-8E0489790A5E}' />
     </worksheet>
     <worksheet name='Svc Data Usage'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Churn Rate by Data Usage Tier</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Data_Usage_Tier]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column-instance column='[Data_Usage_Tier]' derivation='None' name='[none:Data_Usage_Tier:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1538,17 +1874,29 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <text column='[ds_customers].[Calc_Churn_Rate]' />
+              <text column='[ds_customers].[usr:Calc_Churn_Rate:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-color' value='#38bdf8' /><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Data_Usage_Tier]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[none:Data_Usage_Tier:nk]</cols>
       </table>
+      <simple-id uuid='{4FE2FC68-E79C-5441-9CBF-4DFA1D3919B9}' />
     </worksheet>
     <worksheet name='Svc Extra Charges'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Extra Intl vs Extra Data Charges</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='integer' name='[Extra Data Charges]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Extra International Charges]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Churn Label]' role='dimension' type='nominal' />
+            <column-instance column='[Extra Data Charges]' derivation='Sum' name='[sum:Extra Data Charges:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Extra International Charges]' derivation='Sum' name='[sum:Extra International Charges:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Churn Label]' derivation='None' name='[none:Churn Label:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1560,17 +1908,27 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Circle' />
           <encodings>
-              <color column='[ds_customers].[Churn Label]' />
+              <color column='[ds_customers].[none:Churn Label:nk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='false' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Extra International Charges]</rows><cols>[ds_customers].[Extra Data Charges]</cols>
+        <rows>[ds_customers].[sum:Extra International Charges:qk]</rows><cols>[ds_customers].[sum:Extra Data Charges:qk]</cols>
       </table>
+      <simple-id uuid='{104556A3-B9AF-5D91-B089-16E80313A86B}' />
     </worksheet>
     <worksheet name='Svc Bill Shock'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Intl Bill Shock Risk Exposure</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Calc_Bill_Shock]' role='dimension' type='nominal'><calculation class='tableau' formula='IF [Intl_Active_No_Plan] = &apos;Yes&apos; AND [Extra International Charges] &gt; 0 THEN &apos;Bill Shock Risk&apos; ELSE &apos;Standard&apos; END' /></column>
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column-instance column='[Calc_Bill_Shock]' derivation='User' name='[usr:Calc_Bill_Shock:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1582,18 +1940,32 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Calc_Bill_Shock]' />
-              <text column='[ds_customers].[Calc_Total_Customers]' />
+              <color column='[ds_customers].[usr:Calc_Bill_Shock:nk]' />
+              <text column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Total_Customers]</rows><cols>[ds_customers].[Calc_Bill_Shock]</cols>
+        <rows>[ds_customers].[usr:Calc_Total_Customers:qk]</rows><cols>[ds_customers].[usr:Calc_Bill_Shock:nk]</cols>
       </table>
+      <simple-id uuid='{8C420F57-8F64-5B8A-9724-5E0759F6408D}' />
     </worksheet>
     <worksheet name='Seg Value Risk Matrix'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Segment Avg Charge vs Churn Rate</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Avg_Monthly_Rev]' role='measure' type='quantitative'><calculation class='tableau' formula='AVG([Monthly Charge])' /></column>
+            <column datatype='real' name='[Calc_Churn_Rate]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Churned_Customers] / [Calc_Total_Customers]' /></column>
+            <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column-instance column='[Calc_Avg_Monthly_Rev]' derivation='User' name='[usr:Calc_Avg_Monthly_Rev:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Churn_Rate]' derivation='User' name='[usr:Calc_Churn_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1605,19 +1977,29 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Circle' />
           <encodings>
-              <color column='[ds_customers].[Customer_Segment]' />
-              <size column='[ds_customers].[Calc_Total_Customers]' />
-              <text column='[ds_customers].[Customer_Segment]' />
+              <color column='[ds_customers].[none:Customer_Segment:nk]' />
+              <size column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
+              <text column='[ds_customers].[none:Customer_Segment:nk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Churn_Rate]</rows><cols>[ds_customers].[Calc_Avg_Monthly_Rev]</cols>
+        <rows>[ds_customers].[usr:Calc_Churn_Rate:qk]</rows><cols>[ds_customers].[usr:Calc_Avg_Monthly_Rev:qk]</cols>
       </table>
+      <simple-id uuid='{C2A766F5-7616-5E88-A05A-787B8E93C320}' />
     </worksheet>
     <worksheet name='Seg Revenue Share'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>MRR by Business Segment</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Total_MRR_All]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Monthly Charge])' /></column>
+            <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column-instance column='[Calc_Total_MRR_All]' derivation='User' name='[usr:Calc_Total_MRR_All:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1629,18 +2011,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Customer_Segment]' />
-              <text column='[ds_customers].[Calc_Total_MRR_All]' />
+              <color column='[ds_customers].[none:Customer_Segment:nk]' />
+              <text column='[ds_customers].[usr:Calc_Total_MRR_All:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Customer_Segment]</rows><cols>[ds_customers].[Calc_Total_MRR_All]</cols>
+        <rows>[ds_customers].[none:Customer_Segment:nk]</rows><cols>[ds_customers].[usr:Calc_Total_MRR_All:qk]</cols>
       </table>
+      <simple-id uuid='{09224D07-22BB-5587-96C0-0F5B4B483E88}' />
     </worksheet>
     <worksheet name='Seg KMeans Profiles'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>K-Means Clusters (k=4) Churn Rate</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_clusters' name='ds_clusters' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_clusters' name='ds_clusters' /></datasources>
+          <datasource-dependencies datasource='ds_clusters'>
+            <column datatype='real' name='[Churn_Rate]' role='measure' type='quantitative' />
+            <column datatype='string' name='[KMeans_Cluster]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Customers]' role='measure' type='quantitative' />
+            <column-instance column='[Churn_Rate]' derivation='Sum' name='[sum:Churn_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[KMeans_Cluster]' derivation='None' name='[none:KMeans_Cluster:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Customers]' derivation='Sum' name='[sum:Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1652,18 +2046,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_clusters].[KMeans_Cluster]' />
-              <text column='[ds_clusters].[Customers]' />
+              <color column='[ds_clusters].[none:KMeans_Cluster:nk]' />
+              <text column='[ds_clusters].[sum:Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_clusters].[KMeans_Cluster]</rows><cols>[ds_clusters].[Churn_Rate]</cols>
+        <rows>[ds_clusters].[none:KMeans_Cluster:nk]</rows><cols>[ds_clusters].[sum:Churn_Rate:qk]</cols>
       </table>
+      <simple-id uuid='{BFFC29C3-B8B3-5DD2-8ED2-78C690A6836B}' />
     </worksheet>
     <worksheet name='ML Model Comparison'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Model ROC-AUC Comparison</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_model_comp' name='ds_model_comp' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_model_comp' name='ds_model_comp' /></datasources>
+          <datasource-dependencies datasource='ds_model_comp'>
+            <column datatype='real' name='[Test_ROC_AUC]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Model]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Is_Selected]' role='dimension' type='nominal' />
+            <column-instance column='[Test_ROC_AUC]' derivation='Sum' name='[sum:Test_ROC_AUC:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Model]' derivation='None' name='[none:Model:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Is_Selected]' derivation='None' name='[none:Is_Selected:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1675,18 +2081,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_model_comp].[Is_Selected]' />
-              <text column='[ds_model_comp].[Test_ROC_AUC]' />
+              <color column='[ds_model_comp].[none:Is_Selected:nk]' />
+              <text column='[ds_model_comp].[sum:Test_ROC_AUC:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_model_comp].[Model]</rows><cols>[ds_model_comp].[Test_ROC_AUC]</cols>
+        <rows>[ds_model_comp].[none:Model:nk]</rows><cols>[ds_model_comp].[sum:Test_ROC_AUC:qk]</cols>
       </table>
+      <simple-id uuid='{CB35466D-66E2-5FB4-A79B-483B1BBA946D}' />
     </worksheet>
     <worksheet name='ML ROC Curves'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>ROC Curves (All 5 Models)</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_roc' name='ds_roc' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_roc' name='ds_roc' /></datasources>
+          <datasource-dependencies datasource='ds_roc'>
+            <column datatype='real' name='[FPR]' role='measure' type='quantitative' />
+            <column datatype='real' name='[TPR]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Model]' role='dimension' type='nominal' />
+            <column-instance column='[FPR]' derivation='None' name='[none:FPR:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[TPR]' derivation='None' name='[none:TPR:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Model]' derivation='None' name='[none:Model:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1698,17 +2116,27 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Line' />
           <encodings>
-              <color column='[ds_roc].[Model]' />
+              <color column='[ds_roc].[none:Model:nk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='false' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_roc].[TPR]</rows><cols>[ds_roc].[FPR]</cols>
+        <rows>[ds_roc].[none:TPR:qk]</rows><cols>[ds_roc].[none:FPR:qk]</cols>
       </table>
+      <simple-id uuid='{7276737A-DEEE-577B-92BE-432B84CAAA40}' />
     </worksheet>
     <worksheet name='ML TreeSHAP Top12'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Feature Importance (Exact TreeSHAP)</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_fi' name='ds_fi' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_fi' name='ds_fi' /></datasources>
+          <datasource-dependencies datasource='ds_fi'>
+            <column datatype='real' name='[Mean_Abs_SHAP]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Feature]' role='dimension' type='nominal' />
+            <column-instance column='[Mean_Abs_SHAP]' derivation='Sum' name='[sum:Mean_Abs_SHAP:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Feature]' derivation='None' name='[none:Feature:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1720,17 +2148,29 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <text column='[ds_fi].[Mean_Abs_SHAP]' />
+              <text column='[ds_fi].[sum:Mean_Abs_SHAP:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-color' value='#6366f1' /><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_fi].[Feature]</rows><cols>[ds_fi].[Mean_Abs_SHAP]</cols>
+        <rows>[ds_fi].[none:Feature:nk]</rows><cols>[ds_fi].[sum:Mean_Abs_SHAP:qk]</cols>
       </table>
+      <simple-id uuid='{69737EC2-189A-508D-B7CF-D8885F06813C}' />
     </worksheet>
     <worksheet name='ML Confusion Matrix'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Hold-Out Confusion Matrix</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_cm' name='ds_cm' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_cm' name='ds_cm' /></datasources>
+          <datasource-dependencies datasource='ds_cm'>
+            <column datatype='string' name='[Predicted]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Actual]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Count]' role='measure' type='quantitative' />
+            <column-instance column='[Predicted]' derivation='None' name='[none:Predicted:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Actual]' derivation='None' name='[none:Actual:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Count]' derivation='Sum' name='[sum:Count:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1742,18 +2182,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Square' />
           <encodings>
-              <color column='[ds_cm].[Count]' />
-              <text column='[ds_cm].[Count]' />
+              <color column='[ds_cm].[sum:Count:qk]' />
+              <text column='[ds_cm].[sum:Count:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_cm].[Actual]</rows><cols>[ds_cm].[Predicted]</cols>
+        <rows>[ds_cm].[none:Actual:nk]</rows><cols>[ds_cm].[none:Predicted:nk]</cols>
       </table>
+      <simple-id uuid='{775E7699-FA1F-5867-987D-75534D7FD825}' />
     </worksheet>
     <worksheet name='ML Prob Dist'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Out-of-Sample Risk Tier Distribution</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Risk_Segment]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_Total_Customers]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column>
+            <column-instance column='[Risk_Segment]' derivation='None' name='[none:Risk_Segment:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_Total_Customers]' derivation='User' name='[usr:Calc_Total_Customers:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1765,18 +2215,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Risk_Segment]' />
-              <text column='[ds_customers].[Calc_Total_Customers]' />
+              <color column='[ds_customers].[none:Risk_Segment:nk]' />
+              <text column='[ds_customers].[usr:Calc_Total_Customers:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_Total_Customers]</rows><cols>[ds_customers].[Risk_Segment]</cols>
+        <rows>[ds_customers].[usr:Calc_Total_Customers:qk]</rows><cols>[ds_customers].[none:Risk_Segment:nk]</cols>
       </table>
+      <simple-id uuid='{E4BD4317-80DE-5305-8FE8-845AB5065937}' />
     </worksheet>
     <worksheet name='Sim Scenario Net'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Net Benefit (12m Simulated)</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_scenarios' name='ds_scenarios' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_scenarios' name='ds_scenarios' /></datasources>
+          <datasource-dependencies datasource='ds_scenarios'>
+            <column datatype='string' name='[Scenario]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Net_Retention_Benefit_12m]' role='measure' type='quantitative' />
+            <column-instance column='[Scenario]' derivation='None' name='[none:Scenario:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Net_Retention_Benefit_12m]' derivation='Sum' name='[sum:Net_Retention_Benefit_12m:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1788,18 +2248,28 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_scenarios].[Scenario]' />
-              <text column='[ds_scenarios].[Net_Retention_Benefit_12m]' />
+              <color column='[ds_scenarios].[none:Scenario:nk]' />
+              <text column='[ds_scenarios].[sum:Net_Retention_Benefit_12m:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_scenarios].[Net_Retention_Benefit_12m]</rows><cols>[ds_scenarios].[Scenario]</cols>
+        <rows>[ds_scenarios].[sum:Net_Retention_Benefit_12m:qk]</rows><cols>[ds_scenarios].[none:Scenario:nk]</cols>
       </table>
+      <simple-id uuid='{81EA6DD7-197E-5054-828C-8E9C3D90876D}' />
     </worksheet>
     <worksheet name='Sim Scenario ROI'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Campaign ROI % by Scenario</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_scenarios' name='ds_scenarios' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_scenarios' name='ds_scenarios' /></datasources>
+          <datasource-dependencies datasource='ds_scenarios'>
+            <column datatype='string' name='[Scenario]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Campaign_ROI_Pct]' role='measure' type='quantitative' />
+            <column-instance column='[Scenario]' derivation='None' name='[none:Scenario:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Campaign_ROI_Pct]' derivation='Sum' name='[sum:Campaign_ROI_Pct:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1811,18 +2281,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_scenarios].[Scenario]' />
-              <text column='[ds_scenarios].[Campaign_ROI_Pct]' />
+              <color column='[ds_scenarios].[none:Scenario:nk]' />
+              <text column='[ds_scenarios].[sum:Campaign_ROI_Pct:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_scenarios].[Campaign_ROI_Pct]</rows><cols>[ds_scenarios].[Scenario]</cols>
+        <rows>[ds_scenarios].[sum:Campaign_ROI_Pct:qk]</rows><cols>[ds_scenarios].[none:Scenario:nk]</cols>
       </table>
+      <simple-id uuid='{7D91B490-AB09-5269-9893-E225D5719E2F}' />
     </worksheet>
     <worksheet name='Sim Sensitivity'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Sensitivity: Discount % vs Save Rate</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_sensitivity' name='ds_sensitivity' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_sensitivity' name='ds_sensitivity' /></datasources>
+          <datasource-dependencies datasource='ds_sensitivity'>
+            <column datatype='real' name='[Success_Rate]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Discount_Pct]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Net_Benefit_12m]' role='measure' type='quantitative' />
+            <column-instance column='[Success_Rate]' derivation='None' name='[none:Success_Rate:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Discount_Pct]' derivation='None' name='[none:Discount_Pct:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Net_Benefit_12m]' derivation='Sum' name='[sum:Net_Benefit_12m:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1834,18 +2316,32 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Square' />
           <encodings>
-              <color column='[ds_sensitivity].[Net_Benefit_12m]' />
-              <text column='[ds_sensitivity].[Net_Benefit_12m]' />
+              <color column='[ds_sensitivity].[sum:Net_Benefit_12m:qk]' />
+              <text column='[ds_sensitivity].[sum:Net_Benefit_12m:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_sensitivity].[Discount_Pct]</rows><cols>[ds_sensitivity].[Success_Rate]</cols>
+        <rows>[ds_sensitivity].[none:Discount_Pct:qk]</rows><cols>[ds_sensitivity].[none:Success_Rate:qk]</cols>
       </table>
+      <simple-id uuid='{25FB9633-79AA-5EDF-9045-4EFFC7D738AE}' />
     </worksheet>
     <worksheet name='Rec Impact Effort'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Impact vs Effort Priority Matrix</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_recs' name='ds_recs' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_recs' name='ds_recs' /></datasources>
+          <datasource-dependencies datasource='ds_recs'>
+            <column datatype='integer' name='[Effort_Score_10]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Impact_Score_10]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Priority]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Rec_ID]' role='dimension' type='nominal' />
+            <column-instance column='[Effort_Score_10]' derivation='Sum' name='[sum:Effort_Score_10:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Impact_Score_10]' derivation='Sum' name='[sum:Impact_Score_10:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Priority]' derivation='None' name='[none:Priority:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Rec_ID]' derivation='None' name='[none:Rec_ID:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1857,18 +2353,32 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Circle' />
           <encodings>
-              <color column='[ds_recs].[Priority]' />
-              <text column='[ds_recs].[Rec_ID]' />
+              <color column='[ds_recs].[none:Priority:nk]' />
+              <text column='[ds_recs].[none:Rec_ID:nk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_recs].[Impact_Score_10]</rows><cols>[ds_recs].[Effort_Score_10]</cols>
+        <rows>[ds_recs].[sum:Impact_Score_10:qk]</rows><cols>[ds_recs].[sum:Effort_Score_10:qk]</cols>
       </table>
+      <simple-id uuid='{C7D699F1-8BF9-5BB1-9565-009BDCD8A43F}' />
     </worksheet>
     <worksheet name='Rec Roadmap Table'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Department-Wise Action Roadmap</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_recs' name='ds_recs' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_recs' name='ds_recs' /></datasources>
+          <datasource-dependencies datasource='ds_recs'>
+            <column datatype='integer' name='[Impact_Score_10]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Initiative]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Horizon]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column-instance column='[Impact_Score_10]' derivation='Sum' name='[sum:Impact_Score_10:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Initiative]' derivation='None' name='[none:Initiative:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Horizon]' derivation='None' name='[none:Horizon:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1880,18 +2390,32 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_recs].[Horizon]' />
-              <text column='[ds_recs].[Department]' />
+              <color column='[ds_recs].[none:Horizon:nk]' />
+              <text column='[ds_recs].[none:Department:nk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_recs].[Initiative]</rows><cols>[ds_recs].[Impact_Score_10]</cols>
+        <rows>[ds_recs].[none:Initiative:nk]</rows><cols>[ds_recs].[sum:Impact_Score_10:qk]</cols>
       </table>
+      <simple-id uuid='{DD8A8997-A4D2-5DD3-8AA2-B6D9BDE589D4}' />
     </worksheet>
     <worksheet name='C360 Watchlist'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Active High-Risk Customer Watchlist</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='real' name='[Calc_Rev_at_Risk_Annual]' role='measure' type='quantitative'><calculation class='tableau' formula='[Calc_Rev_at_Risk_Monthly] * 12' /></column>
+            <column datatype='string' name='[Customer ID]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Risk_Segment]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column-instance column='[Calc_Rev_at_Risk_Annual]' derivation='User' name='[usr:Calc_Rev_at_Risk_Annual:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Customer ID]' derivation='None' name='[none:Customer ID:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Risk_Segment]' derivation='None' name='[none:Risk_Segment:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1903,18 +2427,30 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Risk_Segment]' />
-              <text column='[ds_customers].[Customer_Segment]' />
+              <color column='[ds_customers].[none:Risk_Segment:nk]' />
+              <text column='[ds_customers].[none:Customer_Segment:nk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Customer ID]</rows><cols>[ds_customers].[Calc_Rev_at_Risk_Annual]</cols>
+        <rows>[ds_customers].[none:Customer ID:nk]</rows><cols>[ds_customers].[usr:Calc_Rev_at_Risk_Annual:qk]</cols>
       </table>
+      <simple-id uuid='{994C0D8B-1AA7-56BA-A503-A936AEBF75B8}' />
     </worksheet>
     <worksheet name='C360 Risk Drivers'>
       <layout-options><title><formatted-text><run bold='true' fontcolor='#f8fafc' fontsize='10'>Risk Exposure by Segment &amp; Value</run></formatted-text></title></layout-options>
       <table>
-        <view><datasources><datasource caption='ds_customers' name='ds_customers' /></datasources><aggregation value='true' /></view>
+        <view>
+          <datasources><datasource caption='ds_customers' name='ds_customers' /></datasources>
+          <datasource-dependencies datasource='ds_customers'>
+            <column datatype='string' name='[Customer_Segment]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Calc_High_Risk_Count]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD(IF [Churn_Flag] = 0 AND [Churn_Probability] &gt;= [Parameters].[P_Risk_Threshold] THEN [Customer ID] END)' /></column>
+            <column datatype='string' name='[Value_Segment]' role='dimension' type='nominal' />
+            <column-instance column='[Customer_Segment]' derivation='None' name='[none:Customer_Segment:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calc_High_Risk_Count]' derivation='User' name='[usr:Calc_High_Risk_Count:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Value_Segment]' derivation='None' name='[none:Value_Segment:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
         <style>
           <style-rule element='worksheet'><format attr='background-color' value='#172033' /><format attr='color' value='#f8fafc' /></style-rule>
           <style-rule element='table'><format attr='background-color' value='#172033' /><format attr='band-color' scope='rows' value='#172033' /></style-rule>
@@ -1926,13 +2462,14 @@
         <panes><pane selection-relaxation-option='selection-relaxation-allow'>
           <view><breakdown value='auto' /></view><mark class='Bar' />
           <encodings>
-              <color column='[ds_customers].[Value_Segment]' />
-              <text column='[ds_customers].[Calc_High_Risk_Count]' />
+              <color column='[ds_customers].[none:Value_Segment:nk]' />
+              <text column='[ds_customers].[usr:Calc_High_Risk_Count:qk]' />
           </encodings>
           <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
         </pane></panes>
-        <rows>[ds_customers].[Calc_High_Risk_Count]</rows><cols>[ds_customers].[Customer_Segment]</cols>
+        <rows>[ds_customers].[usr:Calc_High_Risk_Count:qk]</rows><cols>[ds_customers].[none:Customer_Segment:nk]</cols>
       </table>
+      <simple-id uuid='{7F72510F-6526-55D1-A01F-9E8653FE6B63}' />
     </worksheet>
   </worksheets>
   <dashboards>
@@ -1941,7 +2478,7 @@
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  01 Executive Command Center</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Executive KPI overview, churn split, top drivers &amp; revenue exposure  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  01 Executive Command Center</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>Executive KPI overview, churn split, top drivers &amp; revenue exposure  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2035,13 +2572,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{B074EDEC-EDA9-5907-BB0F-3892358B24C5}' />
     </dashboard>
     <dashboard name='02 Churn Intelligence'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  02 Churn Intelligence</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Root-cause post-churn analysis distinct from pre-churn ML predictors  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  02 Churn Intelligence</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>Root-cause post-churn analysis distinct from pre-churn ML predictors  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2105,13 +2643,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{377CA99E-13DC-5928-87E7-713F6F80196E}' />
     </dashboard>
     <dashboard name='03 Customer Demographics'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  03 Customer Demographics</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Age, gender, senior citizen &amp; tenure profiles with sample counts  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  03 Customer Demographics</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>Age, gender, senior citizen &amp; tenure profiles with sample counts  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2178,13 +2717,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{FF763A34-EA00-5732-A03B-DD7E3CB58575}' />
     </dashboard>
     <dashboard name='04 Geographic Intelligence'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  04 Geographic Intelligence</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>50 US states + DC mapped cleanly (0 unmatched postal codes)  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  04 Geographic Intelligence</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>50 US states + DC mapped cleanly (0 unmatched postal codes)  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2245,13 +2785,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{8D6076B9-1904-5B58-8FB6-EF51B53E14B4}' />
     </dashboard>
     <dashboard name='05 Contract &amp; Subscription'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  05 Contract &amp; Subscription</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Contract commitment, payment channel, data plans, intl &amp; groups  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  05 Contract &amp; Subscription</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>Contract commitment, payment channel, data plans, intl &amp; groups  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2318,13 +2859,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{7200FEBB-979F-5891-A361-B90321242C02}' />
     </dashboard>
     <dashboard name='06 Revenue &amp; Financial'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  06 Revenue &amp; Financial</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>CFO view: actual MRR, annualized churn loss, CLV &amp; predicted risk  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  06 Revenue &amp; Financial</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>CFO view: actual MRR, annualized churn loss, CLV &amp; predicted risk  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2400,13 +2942,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{AE467733-4D0B-5F03-BF24-56A2992826B1}' />
     </dashboard>
     <dashboard name='07 Service Performance'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  07 Service Performance</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Support call cliff, data usage, overage fees &amp; intl bill shock  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  07 Service Performance</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>Support call cliff, data usage, overage fees &amp; intl bill shock  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2470,13 +3013,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{F2F7F822-015E-5AAD-9E8A-BAC9CDBF4FBA}' />
     </dashboard>
     <dashboard name='08 Customer Segmentation'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  08 Customer Segmentation</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Rule-based 7-segment taxonomy compared with K-Means (k=4)  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  08 Customer Segmentation</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>Rule-based 7-segment taxonomy compared with K-Means (k=4)  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2537,13 +3081,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{441B1E5F-8D76-5DEF-962C-E09E5EB8AA5A}' />
     </dashboard>
     <dashboard name='09 Predictive Churn ML'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  09 Predictive Churn ML</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Leakage-free 5-model benchmark, ROC curves, confusion matrix &amp; TreeSHAP  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  09 Predictive Churn ML</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>Leakage-free 5-model benchmark, ROC curves, confusion matrix &amp; TreeSHAP  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2610,13 +3155,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{2282F5BE-0C82-5D60-9F9E-2AF97BC03898}' />
     </dashboard>
     <dashboard name='10 Retention Simulator'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  10 Retention Simulator</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>SIMULATED what-if retention scenarios &amp; sensitivity matrix (non-causal)  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  10 Retention Simulator</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>SIMULATED what-if retention scenarios &amp; sensitivity matrix (non-causal)  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2692,13 +3238,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{BD91BF50-783B-5C47-99A3-D226CE24E5BC}' />
     </dashboard>
     <dashboard name='11 Strategic Recommendations'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  11 Strategic Recommendations</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Impact vs effort prioritization matrix &amp; department roadmap  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  11 Strategic Recommendations</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>Impact vs effort prioritization matrix &amp; department roadmap  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2756,13 +3303,14 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{EC3668D6-99AD-5B02-9F84-CFBDDC2188E4}' />
     </dashboard>
     <dashboard name='12 Customer 360'>
       <style><style-rule element='table'><format attr='background-color' value='#0b1120' /></style-rule></style>
       <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
       <zones>
         <zone h='6889' id='1' type-v2='text' w='100000' x='0' y='0'>
-          <formatted-text><run bold='true' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontcolor='#94a3b8' fontsize='11'>  |  12 Customer 360</run><run>&#10;</run><run fontcolor='#94a3b8' fontsize='8'>Anonymized high-risk active watchlist with churn probabilities &amp; drivers  |  Databel Case Study  |  1600x900</run></formatted-text>
+          <formatted-text><run bold='true' fontalignment='0' fontcolor='#38bdf8' fontsize='16'>CLIENTMETRICS</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='11'>  |  12 Customer 360</run><run>&#10;</run><run fontalignment='0' fontcolor='#94a3b8' fontsize='8'>Anonymized high-risk active watchlist with churn probabilities &amp; drivers  |  Databel Case Study  |  1600x900</run></formatted-text>
           <zone-style><format attr='background-color' value='#111827' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
         <zone h='5778' id='2' type-v2='text' w='11250' x='625' y='8444'>
@@ -2829,20 +3377,387 @@
           <zone-style><format attr='background-color' value='#172033' /><format attr='margin' value='2' /><format attr='border-color' value='#263248' /><format attr='border-style' value='solid' /><format attr='border-width' value='1' /></zone-style>
         </zone>
       </zones>
+      <simple-id uuid='{9AF9E9D4-2D84-5449-AAB7-EF85A9E0321B}' />
     </dashboard>
   </dashboards>
   <windows saved-dpi-scale-factor='1.0' source-height='30'>
-    <window class='dashboard' maximized='true' name='01 Executive Command Center'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='02 Churn Intelligence'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='03 Customer Demographics'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='04 Geographic Intelligence'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='05 Contract &amp; Subscription'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='06 Revenue &amp; Financial'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='07 Service Performance'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='08 Customer Segmentation'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='09 Predictive Churn ML'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='10 Retention Simulator'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='11 Strategic Recommendations'><viewpoints /><active id='-1' /></window>
-    <window class='dashboard' maximized='true' name='12 Customer 360'><viewpoints /><active id='-1' /></window>
+    <window class='worksheet' name='KPI Total Customers'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{EBDC184A-4CE3-552F-8F02-16EEF35E535C}' />
+    </window>
+    <window class='worksheet' name='KPI Churned Customers'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{17112804-DA4D-56F9-AEA1-C71EBED12AB9}' />
+    </window>
+    <window class='worksheet' name='KPI Churn Rate'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{B19856D5-EFA0-5A1C-A88B-FF5930AEC613}' />
+    </window>
+    <window class='worksheet' name='KPI Retention Rate'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{DDE95CDF-43C1-52CF-8911-6154865A8D3D}' />
+    </window>
+    <window class='worksheet' name='KPI Active MRR'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{7610B1C8-30C8-5063-B093-18689CB443D1}' />
+    </window>
+    <window class='worksheet' name='KPI Annual Loss'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{E0A251F4-22AB-50FE-8397-A6B317FA3668}' />
+    </window>
+    <window class='worksheet' name='KPI High Risk Count'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{CDB8137E-EF65-55D4-894F-74346D380D9A}' />
+    </window>
+    <window class='worksheet' name='KPI Rev at Risk'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{470CEDC8-32F2-5A11-9092-76736C81FAF1}' />
+    </window>
+    <window class='worksheet' name='KPI Avg CLV'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{A59B706D-77DB-55E6-A59F-82FA43B2907F}' />
+    </window>
+    <window class='worksheet' name='KPI Sim Benefit'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{17DAF737-C6FF-56DF-B454-623E70BE8C59}' />
+    </window>
+    <window class='worksheet' name='KPI Sim ROI'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{90B32201-1A58-583A-8C93-44D769973451}' />
+    </window>
+    <window class='worksheet' name='KPI Sim Breakeven'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{D5CB3D7C-4508-5EF2-A3BC-655689938160}' />
+    </window>
+    <window class='worksheet' name='KPI Sim Retained'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{564FE22A-62DF-5CBD-89F6-BE0056A3C551}' />
+    </window>
+    <window class='worksheet' name='KPI Sim Cost'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{7604A325-D8EC-53DC-A693-E4B2D0CEFE65}' />
+    </window>
+    <window class='worksheet' name='Exec Churn Split'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{29020452-559F-5926-80A0-820E74FA5355}' />
+    </window>
+    <window class='worksheet' name='Exec Churn by Segment'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{C8A6216B-1C7A-59CE-A3A2-EA1B14555A4E}' />
+    </window>
+    <window class='worksheet' name='Exec Top Reasons'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{30ADCE23-FF98-53D2-A02E-AB3E7C443D6E}' />
+    </window>
+    <window class='worksheet' name='Exec Contract Churn'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{C63A6DE5-D82A-5504-8CF4-3451409FC6FA}' />
+    </window>
+    <window class='worksheet' name='Exec Geo Overview'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{1E73BC71-3391-5495-8722-838F84E5AC28}' />
+    </window>
+    <window class='worksheet' name='Exec Rev Exposure'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{AD2E17E7-CB33-5D31-BEA0-60B158362FC0}' />
+    </window>
+    <window class='worksheet' name='Churn Category Treemap'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{9AB59DBB-58E7-54C0-A536-E87C35AC125A}' />
+    </window>
+    <window class='worksheet' name='Churn Pareto'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{13C1B2A6-A4C1-5354-887F-70638E6B5796}' />
+    </window>
+    <window class='worksheet' name='Churn by Contract Matrix'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{384FDD3C-21A0-5E63-8142-403AA7A87742}' />
+    </window>
+    <window class='worksheet' name='Complaint Heatmap'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{5401EBFA-1117-5A27-B1AD-4B55A4298FF5}' />
+    </window>
+    <window class='worksheet' name='Demo Age Group Churn'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{5E539B55-9638-57FC-84A5-610786BD1A10}' />
+    </window>
+    <window class='worksheet' name='Demo Gender Churn'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{2BD19BE2-8AE4-58D3-A7BC-4A6EE926876E}' />
+    </window>
+    <window class='worksheet' name='Demo Senior Analysis'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{01065CFB-8024-57DE-B963-8540A48CCB1E}' />
+    </window>
+    <window class='worksheet' name='Demo Age vs Charge'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{26D42C6D-0FE6-5C4F-BCB0-BF2A0B78A217}' />
+    </window>
+    <window class='worksheet' name='Demo Tenure Dist'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{027A3D97-3255-531B-B82F-B206DBAD2AC8}' />
+    </window>
+    <window class='worksheet' name='Geo US Map'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{AED5C222-E977-54BB-AE37-5F3861E1CF70}' />
+    </window>
+    <window class='worksheet' name='Geo Region Summary'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{2D1C0A16-769B-5C65-A674-CEE7D29D816B}' />
+    </window>
+    <window class='worksheet' name='Geo Top States'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{9B5ED95A-7B77-55DC-AC30-D4348A755126}' />
+    </window>
+    <window class='worksheet' name='Cont Payment Method'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{8C84558B-C06E-5C02-986A-43FC4D9977C8}' />
+    </window>
+    <window class='worksheet' name='Cont Unlimited Data'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{2222DA7F-8F82-5F78-806D-0F4736902BDA}' />
+    </window>
+    <window class='worksheet' name='Cont Intl Plan Gap'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{37FB1D07-3C07-5517-A707-D661567096A1}' />
+    </window>
+    <window class='worksheet' name='Cont Group Loyalty'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{101392F9-95F4-5A72-926E-643DC18EE393}' />
+    </window>
+    <window class='worksheet' name='Cont Tenure Heatmap'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{E2E7B073-2A1E-5EE7-863E-05220B5468C5}' />
+    </window>
+    <window class='worksheet' name='Rev Loss by Contract'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{981A2261-4A09-58FC-AC2A-8D9F8500B438}' />
+    </window>
+    <window class='worksheet' name='Rev Loss by Region'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{BAE0D68A-3B08-5EF0-B9C0-D5728BDA868A}' />
+    </window>
+    <window class='worksheet' name='Rev Value x Risk'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{C6EBD5AA-8EF9-56BA-8392-521133EDC60A}' />
+    </window>
+    <window class='worksheet' name='Rev CLV by Segment'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{56A849CC-5710-5F43-9000-672FCF8617AC}' />
+    </window>
+    <window class='worksheet' name='Svc Call Cliff'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{0BF3C43E-765E-576A-B5F3-D3437115F2D6}' />
+    </window>
+    <window class='worksheet' name='Svc Data Usage'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{75F50564-F544-5214-B124-5E0D4DA9BCAC}' />
+    </window>
+    <window class='worksheet' name='Svc Extra Charges'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{53A8F09B-30AD-542E-A151-A1CCD04D901F}' />
+    </window>
+    <window class='worksheet' name='Svc Bill Shock'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{1D66FF79-FAFA-5904-9656-923FDF597DA8}' />
+    </window>
+    <window class='worksheet' name='Seg Value Risk Matrix'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{C0FD9F53-E4F2-5DBD-B796-3B7154D90469}' />
+    </window>
+    <window class='worksheet' name='Seg Revenue Share'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{9A517AFE-EE7D-571A-B46E-A93247F46B3F}' />
+    </window>
+    <window class='worksheet' name='Seg KMeans Profiles'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{0D02DC04-27A7-5E65-8FFA-6461D4303CFB}' />
+    </window>
+    <window class='worksheet' name='ML Model Comparison'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{DDBF80DE-E8D3-5970-B0AC-1A168BB9880A}' />
+    </window>
+    <window class='worksheet' name='ML ROC Curves'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{12634573-299F-5C5D-8B8A-6490273F91C6}' />
+    </window>
+    <window class='worksheet' name='ML TreeSHAP Top12'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{07D11B5D-2E6A-5522-93A2-3CBFA86F42F4}' />
+    </window>
+    <window class='worksheet' name='ML Confusion Matrix'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{B515B2F1-4CF8-5BE9-BF3D-23A6DCF0FC5D}' />
+    </window>
+    <window class='worksheet' name='ML Prob Dist'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{53D3F8F3-334D-5748-9172-12028BCCA264}' />
+    </window>
+    <window class='worksheet' name='Sim Scenario Net'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{692C87F3-0E15-5149-BA67-14B5035ECDF4}' />
+    </window>
+    <window class='worksheet' name='Sim Scenario ROI'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{18025167-23E7-52E6-94F2-08AD10DDB972}' />
+    </window>
+    <window class='worksheet' name='Sim Sensitivity'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{56C898EC-79F1-5AA6-A0E9-0CEF89BBA2A2}' />
+    </window>
+    <window class='worksheet' name='Rec Impact Effort'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{2D9D0B43-2BA7-5F2E-9DCF-BFB2CE917C7C}' />
+    </window>
+    <window class='worksheet' name='Rec Roadmap Table'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{323C4E45-2FDB-5E46-97D3-84A05D688327}' />
+    </window>
+    <window class='worksheet' name='C360 Watchlist'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{65221B9C-5E5C-5BED-8177-C22D80159D24}' />
+    </window>
+    <window class='worksheet' name='C360 Risk Drivers'>
+      <cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip></edge></cards>
+      <simple-id uuid='{386CB98B-053C-5DD9-8BBB-CFAAB2093C4E}' />
+    </window>
+    <window class='dashboard' maximized='true' name='01 Executive Command Center'>
+      <viewpoints>
+        <viewpoint name='KPI Total Customers'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Churned Customers'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Churn Rate'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Retention Rate'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Active MRR'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Annual Loss'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI High Risk Count'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Rev at Risk'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Exec Churn Split'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Exec Churn by Segment'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Exec Geo Overview'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Exec Top Reasons'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Exec Contract Churn'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Exec Rev Exposure'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{E801CCED-F820-5582-8856-DE76402C98E0}' />
+    </window>
+    <window class='dashboard' name='02 Churn Intelligence'>
+      <viewpoints>
+        <viewpoint name='Churn Category Treemap'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Churn Pareto'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Churn by Contract Matrix'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Complaint Heatmap'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{877D254D-57B7-5FF1-8862-730EBF3A7D1F}' />
+    </window>
+    <window class='dashboard' name='03 Customer Demographics'>
+      <viewpoints>
+        <viewpoint name='Demo Age Group Churn'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Demo Gender Churn'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Demo Senior Analysis'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Demo Age vs Charge'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Demo Tenure Dist'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{89990E52-D867-56E6-B85D-F0B9EBE158F8}' />
+    </window>
+    <window class='dashboard' name='04 Geographic Intelligence'>
+      <viewpoints>
+        <viewpoint name='Geo US Map'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Geo Top States'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Geo Region Summary'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{2EC4A55A-798E-5956-B764-422F6154A724}' />
+    </window>
+    <window class='dashboard' name='05 Contract &amp; Subscription'>
+      <viewpoints>
+        <viewpoint name='Cont Payment Method'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Cont Unlimited Data'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Cont Intl Plan Gap'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Cont Group Loyalty'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Cont Tenure Heatmap'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{AD456EBB-2E5D-5DE4-B827-D2EB569C141B}' />
+    </window>
+    <window class='dashboard' name='06 Revenue &amp; Financial'>
+      <viewpoints>
+        <viewpoint name='KPI Active MRR'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Annual Loss'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Rev at Risk'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Avg CLV'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Rev Loss by Contract'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Rev Loss by Region'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Rev Value x Risk'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Rev CLV by Segment'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{3E2FDAC2-5D30-51D1-8348-CCE5ECADCE27}' />
+    </window>
+    <window class='dashboard' name='07 Service Performance'>
+      <viewpoints>
+        <viewpoint name='Svc Call Cliff'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Svc Data Usage'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Svc Extra Charges'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Svc Bill Shock'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{2DD09DDD-5CD2-55C9-BDD6-6B7879C8DE6A}' />
+    </window>
+    <window class='dashboard' name='08 Customer Segmentation'>
+      <viewpoints>
+        <viewpoint name='Seg Value Risk Matrix'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Seg Revenue Share'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Seg KMeans Profiles'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{54896F49-68D0-5454-9D7F-FC6E8F65B373}' />
+    </window>
+    <window class='dashboard' name='09 Predictive Churn ML'>
+      <viewpoints>
+        <viewpoint name='ML Model Comparison'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='ML ROC Curves'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='ML Confusion Matrix'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='ML TreeSHAP Top12'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='ML Prob Dist'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{2046210A-7866-5EBE-92EB-ED1FEAE8C206}' />
+    </window>
+    <window class='dashboard' name='10 Retention Simulator'>
+      <viewpoints>
+        <viewpoint name='KPI Sim Retained'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Sim Cost'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Sim Benefit'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Sim ROI'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Sim Breakeven'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Sim Scenario Net'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Sim Scenario ROI'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Sim Sensitivity'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{E108233D-5D07-5A5B-96C7-13B7F8B61ED2}' />
+    </window>
+    <window class='dashboard' name='11 Strategic Recommendations'>
+      <viewpoints>
+        <viewpoint name='Rec Impact Effort'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Rec Roadmap Table'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{AD7E9A01-CFBD-52CA-9398-0B6BE8ABD94D}' />
+    </window>
+    <window class='dashboard' name='12 Customer 360'>
+      <viewpoints>
+        <viewpoint name='KPI High Risk Count'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Rev at Risk'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI Avg CLV'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='C360 Watchlist'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='C360 Risk Drivers'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{147E6F68-E794-56C1-A605-85061774DBB5}' />
+    </window>
   </windows>
 </workbook>
